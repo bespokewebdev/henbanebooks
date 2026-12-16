@@ -72,10 +72,9 @@ collections:
         default: true
         hint: Turn this off when the book sells. It then comes off the lists.
       - name: abebooks_url
-        label: AbeBooks link
+        label: Buying link
         widget: string
-        hint: Open the book on AbeBooks, copy the address from the top of the browser and paste it here.
-        pattern: ['^https?://(www\.)?abebooks\.[a-z.]+/.*[0-9]{6,}', 'Paste the address of the book on AbeBooks. It contains the listing number.']
+        hint: "The book's page on AbeBooks, so it should start with https://www.abebooks.com. Open the book there, copy the address from the top of the browser and paste it here."
       - name: photos
         label: Photos
         widget: image

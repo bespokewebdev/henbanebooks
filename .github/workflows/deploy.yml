@@ -25,6 +25,9 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0        # full history, so the build knows when each book was added
+          filter: blob:none     # but not old file contents: keeps the checkout small and quick
       - uses: actions/setup-node@v5
         with:
           node-version: 22

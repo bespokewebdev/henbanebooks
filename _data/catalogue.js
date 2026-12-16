@@ -7,6 +7,7 @@
 //   content/site.json          contact email and the "Some available titles" picks
 //   content/collections.json   collection names and the AbeBooks categories behind them
 import fs from "node:fs";
+import { execFileSync } from "node:child_process";
 import path from "node:path";
 
 const CONTENT = "content";
@@ -39,9 +40,9 @@ function webpSize(file) {
 }
 
 function toBook(raw, file, collections) {
-  const id = listingNumber(raw.abebooks_url);
+  const id = listingNumber(raw.abebooks_url);     // empty if the buying link isn't an AbeBooks listing
   const title = text(raw.title);
-  if (!id || !title) { console.warn(`[catalogue] skipped ${file}: it needs a title and an AbeBooks link`); return null; }
+  if (!title) { console.warn(`[catalogue] skipped ${file}: it has no title`); return null; }
   const year = text(raw.year), publisher = text(raw.publisher), illustrator = text(raw.illustrator), signed = text(raw.signed);
   const by = text(raw.author) || (illustrator ? `Illustrated by ${illustrator}` : "");
   const format = [text(raw.binding), raw.first_edition ? "first edition" : "", signed ? (signed.startsWith("Inscribed") ? "inscribed" : "signed") : ""]
@@ -55,7 +56,7 @@ function toBook(raw, file, collections) {
     file, id, title, by,
     available: raw.available !== false && Number.isFinite(price),
     abebooks: text(raw.abebooks_url),
-    path: `/books/${slugify(title) || "book"}-${id}/`,
+    path: `/books/${[slugify(title) || "book", id].filter(Boolean).join("-")}/`,
     photos,
     cover: photos[0]?.src || "",
     priceText: Number.isFinite(price) ? aud(price) : "",
@@ -83,6 +84,21 @@ function toBook(raw, file, collections) {
   return book;
 }
 
+// When each book file first appeared in git: file name -> unix time. Empty if git history isn't there.
+function addedTimes() {
+  const times = new Map();
+  try {
+    const out = execFileSync("git", ["-c", "core.quotePath=false", "log", "--no-renames", "--diff-filter=A", "--format=@%ct", "--name-only", "--", "content/data"],
+      { encoding: "utf8", maxBuffer: 64 * 1024 * 1024, stdio: ["ignore", "pipe", "ignore"] });
+    let t = 0;
+    for (const line of out.split("\n")) {
+      if (line.startsWith("@")) t = Number(line.slice(1));
+      else if (line.endsWith(".json")) { const f = path.basename(line, ".json"); if (!times.has(f)) times.set(f, t); }
+    }
+  } catch { console.warn("[catalogue] git history not available: Recently listed falls back to AbeBooks order"); }
+  return times;
+}
+
 export default function () {
   const site = readJson(path.join(CONTENT, "site.json"));
   const collections = (readJson(path.join(CONTENT, "collections.json")).collections || [])
@@ -100,8 +116,8 @@ export default function () {
   // one gets a number added so both pages exist.
   const byListing = new Map(), paths = new Set();
   for (const b of all) {
-    if (byListing.has(b.id)) console.warn(`[catalogue] ${b.file} has the same AbeBooks link as ${byListing.get(b.id)}`);
-    else byListing.set(b.id, b.file);
+    if (b.id && byListing.has(b.id)) console.warn(`[catalogue] ${b.file} has the same AbeBooks link as ${byListing.get(b.id)}`);
+    else if (b.id) byListing.set(b.id, b.file);
     let path = b.path, n = 2;
     while (paths.has(path)) path = b.path.replace(/\/$/, `-${n++}/`);
     paths.add(path); b.path = path;
@@ -110,8 +126,12 @@ export default function () {
   const books = unique.filter((b) => b.available);              // only books for sale are listed
   const byFile = new Map(books.map((b) => [b.file, b]));
 
-  // Newest first: AbeBooks listing numbers go up over time
-  const recent = [...books].sort((a, b) => Number(b.id) - Number(a.id)).slice(0, RECENT_COUNT);
+  // Newest first: by when each book's file was first added to the repo (git history), then by
+  // AbeBooks listing number (those go up over time; all the books brought over from AbeBooks
+  // arrived in one commit, so this keeps them in listing order).
+  const added = addedTimes();
+  const recent = [...books].sort((a, b) => (added.get(b.file) || 0) - (added.get(a.file) || 0) || (Number(b.id) || 0) - (Number(a.id) || 0))
+    .slice(0, RECENT_COUNT);
   const featured = (site.featured || []).map((f) => byFile.get(String(f))).filter(Boolean);
   const listed = collections.filter((c) => books.some((b) => b.collections.some((bc) => bc.slug === c.slug)))
     .map(({ slug, name }) => ({ slug, name }));

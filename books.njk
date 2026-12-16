@@ -46,7 +46,9 @@ eleventyComputed:
             {%- if book.available %}
             <div class="book-page__buy">
               <span class="price">{{ book.priceText }}</span>
+              {%- if book.abebooks %}
               <a class="button" href="{{ book.abebooks }}">View buying options</a>
+              {%- endif %}
             </div>
             {%- else %}
             <p class="book-page__gone">This book is no longer available. <a href="/titles/">See all titles</a></p>

@@ -49,10 +49,36 @@
 .shelf .price { display: block; margin-top: 0.35rem; }
 
 @media (max-width: 56rem) {
-  .hero--shelf .hero__witch { margin-bottom: 0; width: min(80%, 22rem); justify-self: center; }
-  .shelf { padding: var(--space-3) var(--space-2) var(--space-2); }
+  /* Phones and tablets: the buttons stack on the left and the witch flies in beside
+     them from the right, toward the name, her boots dipping into the top of the box
+     as on desktop. The dip stays within the box's top padding, clear of its heading. */
+  .hero--shelf .hero__inner { grid-template-columns: minmax(0, 1fr); row-gap: 0; }
+  .hero--shelf .hero__text { display: contents; }
+  .hero--shelf .hero__actions,
+  .hero--shelf .hero__witch { grid-row: 3; grid-column: 1; }
+  .hero--shelf .hero__actions {
+    flex-direction: column;
+    align-items: flex-start;
+    align-self: start;
+    gap: var(--space-2);
+  }
+  .hero--shelf .hero__witch {
+    --witch-w: min(48vw, 17rem);
+    order: 0;
+    justify-self: end;
+    width: var(--witch-w);
+    margin: var(--space-3) -0.5rem calc(var(--witch-w) * -0.14 - var(--space-3)) 0; /* minus the box's top margin */
+  }
+  .shelf { padding: var(--space-4) var(--space-2) var(--space-2); }
   .shelf ol { grid-template-columns: minmax(0, 1fr); }
   .shelf li { padding-block: 0.8rem; }
+}
+
+/* Too narrow for her to fly beside the buttons: a small phone, zoomed in, or larger
+   text (em here follows the phone's own text size). She takes her own row under the
+   buttons instead, still dipping into the box, so she can never cover them. */
+@media (max-width: 22.4em) {
+  .hero--shelf .hero__witch { grid-row: 4; }
 }
 
 /* keep the witch above the box when the faint sprigs layer is on */
@@ -66,4 +92,7 @@
     max-width: 66rem;
   }
   .hero--shelf > .wrap { padding-inline: clamp(3rem, 5vw, 4.5rem); }
+  /* room to breathe above the name and below the box */
+  .hero--shelf { padding-block: var(--space-5); }
+  .hero--shelf + .section { padding-top: var(--space-5); }
 }
