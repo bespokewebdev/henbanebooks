@@ -42,6 +42,9 @@ collections:
     label_singular: Book
     description: Each book on the site. To take a book off the site when it sells, turn off "For sale".
     folder: content/data
+    # each book's photos go in their own folder, named after the book's file (e.g. content/photos/32577733426/)
+    media_folder: /content/photos/{{filename}}
+    public_folder: /content/photos/{{filename}}
     extension: json
     format: json
     create: true

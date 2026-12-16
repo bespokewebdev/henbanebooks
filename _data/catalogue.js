@@ -95,9 +95,18 @@ export default function () {
     .filter(Boolean)
     .sort((a, b) => a.sortKey.localeCompare(b.sortKey) || a.title.localeCompare(b.title));
 
-  // Two files for the same AbeBooks listing would make two pages at one address: keep the first
-  const seen = new Set();
-  const unique = all.filter((b) => (seen.has(b.id) ? (console.warn(`[catalogue] skipped ${b.file}: same AbeBooks listing as another book`), false) : seen.add(b.id)));
+  // Never drop a book. Two books with the same AbeBooks link are both listed (with a warning in the
+  // build log, as it's usually a pasting mistake); if two would get the same page address, the later
+  // one gets a number added so both pages exist.
+  const byListing = new Map(), paths = new Set();
+  for (const b of all) {
+    if (byListing.has(b.id)) console.warn(`[catalogue] ${b.file} has the same AbeBooks link as ${byListing.get(b.id)}`);
+    else byListing.set(b.id, b.file);
+    let path = b.path, n = 2;
+    while (paths.has(path)) path = b.path.replace(/\/$/, `-${n++}/`);
+    paths.add(path); b.path = path;
+  }
+  const unique = all;
   const books = unique.filter((b) => b.available);              // only books for sale are listed
   const byFile = new Map(books.map((b) => [b.file, b]));
 
