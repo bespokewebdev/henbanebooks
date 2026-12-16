@@ -1,0 +1,74 @@
+---
+layout: base.njk
+pagination:
+  data: catalogue.all
+  size: 1
+  alias: book
+permalink: "{{ book.path }}"
+extraJs: [book.js]
+eleventyComputed:
+  title: "{{ book.title }}{% if book.by %}, {{ book.by }}{% endif %} | Henbane Books"
+  description: "{{ book.summary }}"
+---
+    <section class="section book-page" aria-labelledby="book-title">
+      <div class="wrap">
+        <p class="book-page__back"><a class="button button--quiet button--small button--back" href="/titles/" data-back>Back</a></p>
+        <div class="book-page__grid">
+          <div class="gallery">
+          {%- if book.photos.length %}
+            {%- set first = book.photos[0] %}
+            {%- set n = book.photos.length %}
+            <div class="gallery__stage">
+              <img class="gallery__image" eleventy:ignore src="{{ first.src }}"{% if first.width %} width="{{ first.width }}" height="{{ first.height }}"{% endif %} alt="{{ book.title }}, photo 1 of {{ n }}" fetchpriority="high">
+              {%- if n > 1 %}
+              <button class="gallery__nav gallery__nav--prev" type="button" aria-label="Previous photo" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+              <button class="gallery__nav gallery__nav--next" type="button" aria-label="Next photo" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+              <p class="gallery__count"><span>1</span> of {{ n }}</p>
+              {%- endif %}
+            </div>
+            {%- if n > 1 %}
+            <ul class="gallery__thumbs" aria-label="All photos">
+            {%- for p in book.photos %}
+              <li><button type="button" data-src="{{ p.src | htmlBaseUrl }}" data-alt="{{ book.title }}, photo {{ loop.index }} of {{ n }}" aria-label="Show photo {{ loop.index }} of {{ n }}"{% if loop.first %} aria-current="true"{% endif %}><img src="{{ p.src }}" alt="" eleventy:widths="192" sizes="5rem"></button></li>
+            {%- endfor %}
+            </ul>
+            {%- endif %}
+          {%- else %}
+            <div class="plate" aria-hidden="true">{{ book.title }}</div>
+          {%- endif %}
+          </div>
+
+          <div class="book-page__info">
+            <h1 class="book-page__title" id="book-title">{{ book.title }}</h1>
+            {%- if book.by %}
+            <p class="book-page__author">{{ book.by }}</p>
+            {%- endif %}
+            {%- if book.available %}
+            <div class="book-page__buy">
+              <span class="price">{{ book.priceText }}</span>
+              <a class="button" href="{{ book.abebooks }}">View buying options</a>
+            </div>
+            {%- else %}
+            <p class="book-page__gone">This book is no longer available. <a href="/titles/">See all titles</a></p>
+            {%- endif %}
+            {%- if book.meta.length %}
+            <p class="book-page__meta">{% for line in book.meta %}{% if not loop.first %}<br>{% endif %}{{ line }}{% endfor %}</p>
+            {%- endif %}
+            {%- for para in book.description %}
+            <p>{{ para }}</p>
+            {%- endfor %}
+            {%- if book.details.length %}
+            <h2 class="book-page__subhead">Details</h2>
+            <dl class="book-page__details">
+            {%- for d in book.details %}
+              <div><dt>{{ d.label }}</dt><dd>{{ d.value }}</dd></div>
+            {%- endfor %}
+            </dl>
+            {%- endif %}
+            {%- if book.collections.length %}
+            <p class="book-page__collections">In {% for c in book.collections %}<a href="/titles/?collection={{ c.slug }}">{{ c.name }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</p>
+            {%- endif %}
+          </div>
+        </div>
+      </div>
+    </section>

@@ -1,0 +1,37 @@
+{
+  "title": "The Fatal Shore",
+  "author": "Robert Hughes",
+  "price": 75,
+  "available": true,
+  "abebooks_url": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32332176938",
+  "photos": [
+    "/content/photos/32332176938/01.webp",
+    "/content/photos/32332176938/02.webp",
+    "/content/photos/32332176938/03.webp",
+    "/content/photos/32332176938/04.webp",
+    "/content/photos/32332176938/05.webp",
+    "/content/photos/32332176938/06.webp",
+    "/content/photos/32332176938/07.webp"
+  ],
+  "condition": "As new",
+  "binding": "Hardcover",
+  "first_edition": false,
+  "signed": "",
+  "publisher": "Folio Society, London",
+  "year": "1998",
+  "edition": "",
+  "illustrator": "",
+  "dust_jacket": "",
+  "description": "Folio Society edition of 643 pages published in London in 1998. The book is in as new condition and looks to be unread with red /brown illustrated boards and spine and comes in black slipcase.",
+  "categories": [
+    "Australian history",
+    "Folio Society"
+  ],
+  "other_details": [
+    {
+      "label": "Language",
+      "value": "English"
+    }
+  ],
+  "inventory_number": "43"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Advertisements for myself",
+  "author": "Norman Mailer",
+  "price": 25,
+  "available": true,
+  "abebooks_url": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32311080256",
+  "photos": [
+    "/content/photos/32311080256/01.webp",
+    "/content/photos/32311080256/02.webp",
+    "/content/photos/32311080256/03.webp",
+    "/content/photos/32311080256/04.webp",
+    "/content/photos/32311080256/05.webp",
+    "/content/photos/32311080256/06.webp",
+    "/content/photos/32311080256/07.webp",
+    "/content/photos/32311080256/08.webp"
+  ],
+  "condition": "Fine",
+  "binding": "Hardcover",
+  "first_edition": true,
+  "signed": "",
+  "publisher": "Andre Deutsch, London",
+  "year": "1961",
+  "edition": "1st Edition",
+  "illustrator": "",
+  "dust_jacket": "Very Good",
+  "description": "Black boards. 446 pages.Dust jacket not price clipped ,chipped at back top and top and bottom of spine and now protected by plastic . Book in very good condition without any marks or inscriptions but top a bit browned.",
+  "categories": [
+    "first editions",
+    "Vintage Books"
+  ],
+  "other_details": [
+    {
+      "label": "Language",
+      "value": "English"
+    }
+  ],
+  "inventory_number": "12"
+}

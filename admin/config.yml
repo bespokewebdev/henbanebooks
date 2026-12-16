@@ -1,0 +1,176 @@
+# Henbane Books admin page (Sveltia CMS) at /admin/
+# Sign in: "Sign In with Token", then paste the access token.
+# Every save is one commit to master; GitHub Actions then rebuilds the site (about a minute).
+
+# Branding for the admin page (Sveltia's own options): name and logo on the sign-in screen and in the header
+app_title: Henbane Books
+logo:
+  src: ../assets/favicon.svg
+
+backend:
+  name: github
+  repo: bespokewebdev/henbanebooks
+  branch: master
+  commit_messages:
+    create: "Add {{collection}}: {{slug}}"
+    update: "Update {{collection}}: {{slug}}"
+    delete: "Delete {{collection}}: {{slug}}"
+    uploadMedia: "Upload {{path}}"
+    deleteMedia: "Delete {{path}}"
+
+# Photos: every upload is shrunk to 1200 px and saved as WebP (quality 40), with no location data
+media_folder: content/photos
+public_folder: /content/photos
+media_libraries:
+  default:
+    config:
+      max_file_size: 30000000
+      transformations:
+        raster_image:
+          format: webp
+          quality: 40
+          width: 1200
+          height: 1200
+
+slug:
+  encoding: ascii
+  clean_accents: true
+
+collections:
+  - name: books
+    label: Books
+    label_singular: Book
+    description: Each book on the site. To take a book off the site when it sells, turn off "For sale".
+    folder: content/data
+    extension: json
+    format: json
+    create: true
+    delete: false
+    identifier_field: title
+    slug: "{{slug}}"
+    summary: "{{title}}"
+    sortable_fields: [title, price]
+    view_filters:
+      - label: For sale
+        field: available
+        pattern: true
+      - label: Not for sale
+        field: available
+        pattern: false
+    editor:
+      preview: false
+    fields:
+      - { name: title, label: Title, widget: string }
+      - { name: author, label: Author, widget: string, required: false }
+      - { name: price, label: Price (A$), widget: number, value_type: float, min: 0 }
+      - name: available
+        label: For sale
+        widget: boolean
+        default: true
+        hint: Turn this off when the book sells. It then comes off the lists.
+      - name: abebooks_url
+        label: AbeBooks link
+        widget: string
+        hint: Open the book on AbeBooks, copy the address from the top of the browser and paste it here.
+        pattern: ['^https?://(www\.)?abebooks\.[a-z.]+/.*[0-9]{6,}', 'Paste the address of the book on AbeBooks. It contains the listing number.']
+      - name: photos
+        label: Photos
+        widget: image
+        multiple: true
+        required: false
+        hint: The first photo is the one shown in lists.
+      - name: condition
+        label: Condition
+        widget: select
+        required: false
+        options: [As new, Fine, Near fine, Very good, Good, Fair, Poor]
+      - name: binding
+        label: Binding
+        widget: select
+        required: false
+        options: [Hardcover, Soft cover]
+      - { name: first_edition, label: First edition, widget: boolean, default: false }
+      - name: signed
+        label: Signed
+        widget: select
+        required: false
+        options: ["Signed by Author(s)", "Inscribed by Author(s)", "Signed by Illustrator(s)", "Inscribed by Illustrator(s)"]
+      - { name: publisher, label: Publisher, widget: string, required: false }
+      - { name: year, label: Year published, widget: string, required: false }
+      - { name: edition, label: Edition, widget: string, required: false }
+      - { name: illustrator, label: Illustrator, widget: string, required: false }
+      - name: dust_jacket
+        label: Dust jacket
+        widget: select
+        required: false
+        options: [As New, Fine, Near Fine, Very Good, Good, Fair, Poor, No Jacket]
+      - { name: description, label: Description, widget: text, required: false }
+      - name: categories
+        label: AbeBooks categories
+        label_singular: Category
+        widget: list
+        required: false
+        hint: The same categories as on AbeBooks, e.g. Rackham or Childrens Books. They decide which collections the book is in.
+        field: { name: category, label: Category, widget: string }
+      - name: other_details
+        label: Other details
+        label_singular: Detail
+        widget: list
+        required: false
+        summary: "{{fields.label}}: {{fields.value}}"
+        fields:
+          - { name: label, label: Name, widget: string, hint: "e.g. Language, ISBN 13, Printing" }
+          - { name: value, label: Value, widget: string }
+      - { name: inventory_number, label: Inventory number, widget: string, required: false }
+
+  - name: settings
+    label: Settings
+    editor:
+      preview: false
+    files:
+      - name: site
+        label: Email and featured titles
+        file: content/site.json
+        fields:
+          - name: email
+            label: Email address
+            widget: string
+            hint: Shown at the bottom of every page.
+            pattern: ['^[^@\s]+@[^@\s]+\.[^@\s]+$', 'Enter an email address']
+          - name: featured
+            label: Some available titles
+            widget: relation
+            collection: books
+            value_field: "{{slug}}"
+            search_fields: [title, author]
+            display_fields: [title]
+            multiple: true
+            required: false
+            max: 3
+            hint: Up to three books for the box on the home page. Books not for sale are skipped.
+      - name: collections
+        label: Collections
+        file: content/collections.json
+        fields:
+          - name: collections
+            label: Collections
+            label_singular: Collection
+            widget: list
+            summary: "{{fields.name}}"
+            fields:
+              - { name: name, label: Name, widget: string }
+              - name: categories
+                label: AbeBooks categories
+                label_singular: Category
+                widget: list
+                required: false
+                hint: Books with any of these AbeBooks categories are in this collection.
+                field: { name: category, label: Category, widget: string }
+              - name: includes
+                label: Also include
+                widget: select
+                multiple: true
+                required: false
+                options:
+                  - { label: First editions, value: first_edition }
+                  - { label: Signed or inscribed copies, value: signed }

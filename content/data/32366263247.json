@@ -1,0 +1,34 @@
+{
+  "title": "A Christmas Carol",
+  "author": "Charles Dickens",
+  "price": 45,
+  "available": true,
+  "abebooks_url": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32366263247",
+  "photos": [
+    "/content/photos/32366263247/01.webp",
+    "/content/photos/32366263247/02.webp",
+    "/content/photos/32366263247/03.webp",
+    "/content/photos/32366263247/04.webp",
+    "/content/photos/32366263247/05.webp",
+    "/content/photos/32366263247/06.webp",
+    "/content/photos/32366263247/07.webp",
+    "/content/photos/32366263247/08.webp"
+  ],
+  "condition": "Very good",
+  "binding": "Hardcover",
+  "first_edition": false,
+  "signed": "",
+  "publisher": "Reprint Society",
+  "year": "1951",
+  "edition": "",
+  "illustrator": "John Leech",
+  "dust_jacket": "",
+  "description": "hardcover, brown boards with red spine and gilt lettering. Browned front free end paper. No other marks or inscriptions except an ink squiggle on page 97. See photos. John Leech coloured illustrations throughout. Minimal rubbing on edges and corners. A very good copy. Postage free within Australia.",
+  "categories": [
+    "Dickens",
+    "Illustrated Books",
+    "Vintage Books"
+  ],
+  "other_details": [],
+  "inventory_number": "62"
+}

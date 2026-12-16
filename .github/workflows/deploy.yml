@@ -1,0 +1,50 @@
+# Builds the site with Eleventy and publishes it to GitHub Pages.
+# Runs on every push to master, including each save on the admin page.
+# Free on a public repository (standard GitHub-hosted runner).
+name: Build and deploy
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# One deployment at a time. If saves come in quickly, runs waiting in the queue are
+# replaced by the newest one, so a burst of saves ends in one build of the latest state.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - id: pages
+        uses: actions/configure-pages@v5
+      # base_path is "/henbanebooks" on bespokewebdev.github.io and empty on a custom domain
+      - run: npx @11ty/eleventy --pathprefix="${{ steps.pages.outputs.base_path }}/"
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

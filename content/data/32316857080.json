@@ -1,0 +1,37 @@
+{
+  "title": "The Spire",
+  "author": "William Golding",
+  "price": 75,
+  "available": true,
+  "abebooks_url": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32316857080",
+  "photos": [
+    "/content/photos/32316857080/01.webp",
+    "/content/photos/32316857080/02.webp",
+    "/content/photos/32316857080/03.webp",
+    "/content/photos/32316857080/04.webp",
+    "/content/photos/32316857080/05.webp",
+    "/content/photos/32316857080/06.webp"
+  ],
+  "condition": "Very good",
+  "binding": "Hardcover",
+  "first_edition": true,
+  "signed": "",
+  "publisher": "Faber & Faber, London",
+  "year": "1968",
+  "edition": "1st Edition",
+  "illustrator": "John Piper",
+  "dust_jacket": "Fine",
+  "description": "first edition of this work by Nobel and Booker prize winner William Goulding. ExLibrary copy with Library markings on front and back end papers.See photos. Good tight copy. 223 pages. Very good overall condition indicating that it was not a very popular library book.",
+  "categories": [
+    "first editions",
+    "Nobel Prize winner's books",
+    "Vintage Books"
+  ],
+  "other_details": [
+    {
+      "label": "Language",
+      "value": "English"
+    }
+  ],
+  "inventory_number": "21"
+}

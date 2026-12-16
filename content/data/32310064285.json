@@ -1,0 +1,41 @@
+{
+  "title": "The Exorcist",
+  "author": "William Peter Blatty",
+  "price": 150,
+  "available": true,
+  "abebooks_url": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32310064285",
+  "photos": [
+    "/content/photos/32310064285/01.webp",
+    "/content/photos/32310064285/02.webp",
+    "/content/photos/32310064285/03.webp",
+    "/content/photos/32310064285/04.webp",
+    "/content/photos/32310064285/05.webp",
+    "/content/photos/32310064285/06.webp",
+    "/content/photos/32310064285/07.webp"
+  ],
+  "condition": "Fine",
+  "binding": "Hardcover",
+  "first_edition": true,
+  "signed": "",
+  "publisher": "Blond & Briggs, London",
+  "year": "1972",
+  "edition": "1st Edition",
+  "illustrator": "",
+  "dust_jacket": "Fine",
+  "description": "This is the first UK edition. It is the 1972 second printing made before publication. Printed in Great Britain by Anchor Press on antique laid paper. Black boards. No marks or inscriptions. Top is slightly foxed. Dust jacket in very good condition, not price clipped. This is the classic horror book on which the well-known film was based.",
+  "categories": [
+    "first editions",
+    "Vintage Books"
+  ],
+  "other_details": [
+    {
+      "label": "Language",
+      "value": "English"
+    },
+    {
+      "label": "Printing",
+      "value": "2nd Printing"
+    }
+  ],
+  "inventory_number": "9"
+}

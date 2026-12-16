@@ -1,0 +1,60 @@
+{
+  "title": "The Da Vinci Code",
+  "author": "Brown, Dan",
+  "price": 995,
+  "available": true,
+  "abebooks_url": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32323292715",
+  "photos": [
+    "/content/photos/32323292715/01.webp",
+    "/content/photos/32323292715/02.webp",
+    "/content/photos/32323292715/03.webp",
+    "/content/photos/32323292715/04.webp",
+    "/content/photos/32323292715/05.webp",
+    "/content/photos/32323292715/06.webp",
+    "/content/photos/32323292715/07.webp"
+  ],
+  "condition": "As new",
+  "binding": "Hardcover",
+  "first_edition": true,
+  "signed": "Signed by Author(s)",
+  "publisher": "Doubleday",
+  "year": "2003",
+  "edition": "1st Edition",
+  "illustrator": "",
+  "dust_jacket": "As New",
+  "description": "Signed first US edition , first printing, April 2003. Doubleday New York. hard cover, black boards and dust jacket (at present covered in Booksellers's removable plastic ) in excellent unclipped condition. No marks or inscriptions except the author's signature directly on the title page. The signature has an accompanying certificate of authenticity. An excellent copy of one of the world's best selling books ever. This copy is in excellent \"as new\" condition. See photos.",
+  "categories": [
+    "first editions"
+  ],
+  "other_details": [
+    {
+      "label": "Language",
+      "value": "English"
+    },
+    {
+      "label": "ISBN 13",
+      "value": "9780385504201"
+    },
+    {
+      "label": "ISBN 10",
+      "value": "0385504209"
+    },
+    {
+      "label": "Printing",
+      "value": "1st Printing"
+    },
+    {
+      "label": "Series",
+      "value": "Book 2 of 6: Robert Langdon"
+    },
+    {
+      "label": "Dimensions",
+      "value": "3.023x16.307x24.232 cm"
+    },
+    {
+      "label": "Item weight",
+      "value": "1,050 grams"
+    }
+  ],
+  "inventory_number": "35"
+}

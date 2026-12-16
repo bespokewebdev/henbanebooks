@@ -1,0 +1,42 @@
+{
+  "title": "Over to You",
+  "author": "Roald Dahl",
+  "price": 120,
+  "available": true,
+  "abebooks_url": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32576095713",
+  "photos": [
+    "/content/photos/32576095713/01.webp",
+    "/content/photos/32576095713/02.webp",
+    "/content/photos/32576095713/03.webp",
+    "/content/photos/32576095713/04.webp",
+    "/content/photos/32576095713/05.webp",
+    "/content/photos/32576095713/06.webp",
+    "/content/photos/32576095713/07.webp",
+    "/content/photos/32576095713/08.webp",
+    "/content/photos/32576095713/09.webp",
+    "/content/photos/32576095713/10.webp",
+    "/content/photos/32576095713/11.webp"
+  ],
+  "condition": "Good",
+  "binding": "Hardcover",
+  "first_edition": true,
+  "signed": "",
+  "publisher": "Reynel & Hitchcock, N.Y.",
+  "year": "1946",
+  "edition": "1st Edition",
+  "illustrator": "",
+  "dust_jacket": "",
+  "description": "Grey boards with red lettering on cover and spine, which are both a bit grubby, particularly the spine. See photos. Previous owner's signature on FFEP. Rough cut edges. A few very minor marks throughout. Facsimile dust jacket only. Corners not bumped. Generally in very good condition.",
+  "categories": [
+    "Biography",
+    "first editions",
+    "Roald Dahl"
+  ],
+  "other_details": [
+    {
+      "label": "Language",
+      "value": "English"
+    }
+  ],
+  "inventory_number": "155"
+}

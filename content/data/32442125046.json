@@ -1,0 +1,41 @@
+{
+  "title": "Swiss Family Robinson",
+  "author": "Johann Wyss",
+  "price": 60,
+  "available": true,
+  "abebooks_url": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32442125046",
+  "photos": [
+    "/content/photos/32442125046/01.webp",
+    "/content/photos/32442125046/02.webp",
+    "/content/photos/32442125046/03.webp",
+    "/content/photos/32442125046/04.webp",
+    "/content/photos/32442125046/05.webp",
+    "/content/photos/32442125046/06.webp",
+    "/content/photos/32442125046/07.webp",
+    "/content/photos/32442125046/08.webp",
+    "/content/photos/32442125046/09.webp",
+    "/content/photos/32442125046/10.webp",
+    "/content/photos/32442125046/11.webp"
+  ],
+  "condition": "Good",
+  "binding": "Hardcover",
+  "first_edition": false,
+  "signed": "",
+  "publisher": "Humphrey Milford. OUP, London",
+  "year": "",
+  "edition": "",
+  "illustrator": "T H Robinson",
+  "dust_jacket": "",
+  "description": "Not dated but circa 1920 illustrated by T H. Robinson. Red boards with gilt illustration on spine and cover which has some detachment from the illustrated end papers at both front and back. Pencil inscription. Minor rubbing at top and bottom of spine which also has a mark at the top. Bit of spotting on the last page. Overall a good copy of this classic. See photos.",
+  "categories": [
+    "Illustrated Books",
+    "Vintage Books"
+  ],
+  "other_details": [
+    {
+      "label": "Language",
+      "value": "English"
+    }
+  ],
+  "inventory_number": "105"
+}

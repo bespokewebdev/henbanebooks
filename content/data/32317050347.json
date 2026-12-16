@@ -1,0 +1,50 @@
+{
+  "title": "The Hotel New Hampshire",
+  "author": "Irving, John",
+  "price": 50,
+  "available": true,
+  "abebooks_url": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32317050347",
+  "photos": [
+    "/content/photos/32317050347/01.webp",
+    "/content/photos/32317050347/02.webp",
+    "/content/photos/32317050347/03.webp",
+    "/content/photos/32317050347/04.webp",
+    "/content/photos/32317050347/05.webp"
+  ],
+  "condition": "As new",
+  "binding": "Hardcover",
+  "first_edition": true,
+  "signed": "",
+  "publisher": "E. P. Dutton, NY",
+  "year": "1981",
+  "edition": "1st Edition",
+  "illustrator": "",
+  "dust_jacket": "As New",
+  "description": "Book and dust jacket in near perfect condition at present covered in dealers plastic.",
+  "categories": [
+    "first editions"
+  ],
+  "other_details": [
+    {
+      "label": "Language",
+      "value": "English"
+    },
+    {
+      "label": "ISBN 13",
+      "value": "9780525128007"
+    },
+    {
+      "label": "ISBN 10",
+      "value": "052512800X"
+    },
+    {
+      "label": "Dimensions",
+      "value": "50.8x50.8x50.8 cm"
+    },
+    {
+      "label": "Item weight",
+      "value": "9,071.847 grams"
+    }
+  ],
+  "inventory_number": "24"
+}

@@ -1,0 +1,39 @@
+{
+  "title": "Australia present day",
+  "author": "Sydney Ure Smith",
+  "price": 40,
+  "available": true,
+  "abebooks_url": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32364777115",
+  "photos": [
+    "/content/photos/32364777115/01.webp",
+    "/content/photos/32364777115/02.webp",
+    "/content/photos/32364777115/03.webp",
+    "/content/photos/32364777115/04.webp",
+    "/content/photos/32364777115/05.webp",
+    "/content/photos/32364777115/06.webp",
+    "/content/photos/32364777115/07.webp",
+    "/content/photos/32364777115/08.webp",
+    "/content/photos/32364777115/09.webp"
+  ],
+  "condition": "Very good",
+  "binding": "Hardcover",
+  "first_edition": false,
+  "signed": "",
+  "publisher": "Ure Smith, Sydney",
+  "year": "1943",
+  "edition": "",
+  "illustrator": "",
+  "dust_jacket": "Fair",
+  "description": "illustrated green hardback cover of 112 pages with rare dust jacket with the Dobell portrait. The spine of the book is cracked and repaired with tape. Previous owners signature on front page. Jacket is cracked and worn at edges but in acceptable condition. See photos.",
+  "categories": [
+    "Art",
+    "Australiana"
+  ],
+  "other_details": [
+    {
+      "label": "Printing",
+      "value": "1st Printing"
+    }
+  ],
+  "inventory_number": "57"
+}

@@ -1,0 +1,78 @@
+{
+  "collections": [
+    {
+      "name": "First editions",
+      "categories": [],
+      "includes": [
+        "first_edition"
+      ]
+    },
+    {
+      "name": "Illustrated books",
+      "categories": [
+        "Illustrated Books"
+      ],
+      "includes": []
+    },
+    {
+      "name": "Children's books",
+      "categories": [
+        "Childrens Books"
+      ],
+      "includes": []
+    },
+    {
+      "name": "Australiana",
+      "categories": [
+        "Australiana",
+        "South Australiana",
+        "Australian history"
+      ],
+      "includes": []
+    },
+    {
+      "name": "Signed copies",
+      "categories": [],
+      "includes": [
+        "signed"
+      ]
+    },
+    {
+      "name": "Arthur Rackham",
+      "categories": [
+        "Rackham"
+      ],
+      "includes": []
+    },
+    {
+      "name": "Alice in Wonderland",
+      "categories": [
+        "Alice in Wonderland"
+      ],
+      "includes": []
+    },
+    {
+      "name": "Cricket and sailing",
+      "categories": [
+        "Sailing Books",
+        "Cricket"
+      ],
+      "includes": []
+    },
+    {
+      "name": "Roald Dahl",
+      "categories": [
+        "Roald Dahl"
+      ],
+      "includes": []
+    },
+    {
+      "name": "Spike Milligan and the Goons",
+      "categories": [
+        "Spike Milligan",
+        "The Goons"
+      ],
+      "includes": []
+    }
+  ]
+}

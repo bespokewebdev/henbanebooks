@@ -1,0 +1,47 @@
+{
+  "title": "The Rebel",
+  "author": "Albert Camus",
+  "price": 235,
+  "available": true,
+  "abebooks_url": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32576460557",
+  "photos": [
+    "/content/photos/32576460557/01.webp",
+    "/content/photos/32576460557/02.webp",
+    "/content/photos/32576460557/03.webp",
+    "/content/photos/32576460557/04.webp",
+    "/content/photos/32576460557/05.webp",
+    "/content/photos/32576460557/06.webp",
+    "/content/photos/32576460557/07.webp",
+    "/content/photos/32576460557/08.webp",
+    "/content/photos/32576460557/09.webp",
+    "/content/photos/32576460557/10.webp",
+    "/content/photos/32576460557/11.webp"
+  ],
+  "condition": "Very good",
+  "binding": "Hardcover",
+  "first_edition": true,
+  "signed": "",
+  "publisher": "Hamish Hamilton, London",
+  "year": "1953",
+  "edition": "1st Edition",
+  "illustrator": "",
+  "dust_jacket": "Very Good",
+  "description": "First printing of the first English edition of this Nobel Prize-winning author’s work. Red boards with full cream dust jacket chipped at top and corners and slightly soiled. Not price clipped. Previous owner’s name and bookseller's stamp. Some discolouration on front free end paper and a few spots on edges neither of which detract from this very good tight copy. See photos.",
+  "categories": [
+    "first editions",
+    "Nobel Prize winner's books",
+    "Politics",
+    "Vintage Books"
+  ],
+  "other_details": [
+    {
+      "label": "Language",
+      "value": "English"
+    },
+    {
+      "label": "Printing",
+      "value": "1st Printing"
+    }
+  ],
+  "inventory_number": "160"
+}

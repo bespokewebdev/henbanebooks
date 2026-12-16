@@ -1,0 +1,39 @@
+{
+  "title": "The Country Church",
+  "author": "Washington Irving",
+  "price": 40,
+  "available": true,
+  "abebooks_url": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32524134538",
+  "photos": [
+    "/content/photos/32524134538/01.webp",
+    "/content/photos/32524134538/02.webp",
+    "/content/photos/32524134538/03.webp",
+    "/content/photos/32524134538/04.webp",
+    "/content/photos/32524134538/05.webp",
+    "/content/photos/32524134538/06.webp",
+    "/content/photos/32524134538/07.webp"
+  ],
+  "condition": "Fine",
+  "binding": "Soft cover",
+  "first_edition": true,
+  "signed": "",
+  "publisher": "Dent, London & Toronto",
+  "year": "1930",
+  "edition": "1st Edition",
+  "illustrator": "Roberta Waudby",
+  "dust_jacket": "",
+  "description": "First thus edition with green soft covers and black lettering. One in the series of Aldine Chapbooks. Partially faded on spine and slightly creased where softcovers overlap the body of the book which is in very good condition. Previous owner's inscription. See photos.",
+  "categories": [
+    "Chapbooks",
+    "Classics",
+    "Illustrated Books",
+    "Washington Irving"
+  ],
+  "other_details": [
+    {
+      "label": "Language",
+      "value": "English"
+    }
+  ],
+  "inventory_number": "139"
+}

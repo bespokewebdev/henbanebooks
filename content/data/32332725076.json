@@ -1,0 +1,35 @@
+{
+  "title": "Animal Farm",
+  "author": "George Orwell",
+  "price": 95,
+  "available": true,
+  "abebooks_url": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32332725076",
+  "photos": [
+    "/content/photos/32332725076/01.webp",
+    "/content/photos/32332725076/02.webp",
+    "/content/photos/32332725076/03.webp",
+    "/content/photos/32332725076/04.webp",
+    "/content/photos/32332725076/05.webp"
+  ],
+  "condition": "Good",
+  "binding": "Soft cover",
+  "first_edition": true,
+  "signed": "",
+  "publisher": "Penguin",
+  "year": "1951",
+  "edition": "1st Edition",
+  "illustrator": "",
+  "dust_jacket": "",
+  "description": "The first penguin edition. Price of one and six pence on the front cover which has a brown stain which has seeped through to the front end paper which has name and address of previous owner. See photos. Apart from the above this very early paperback is in very good Collectible condition with just slight chipping at top of spine and very minor shelf wear at bottom.",
+  "categories": [
+    "first editions",
+    "Vintage Books"
+  ],
+  "other_details": [
+    {
+      "label": "Language",
+      "value": "English"
+    }
+  ],
+  "inventory_number": "45"
+}

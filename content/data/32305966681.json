@@ -1,0 +1,42 @@
+{
+  "title": "The looking -glass war",
+  "author": "John Le Carre",
+  "price": 250,
+  "available": true,
+  "abebooks_url": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32305966681",
+  "photos": [
+    "/content/photos/32305966681/01.webp",
+    "/content/photos/32305966681/02.webp",
+    "/content/photos/32305966681/03.webp",
+    "/content/photos/32305966681/04.webp",
+    "/content/photos/32305966681/05.webp",
+    "/content/photos/32305966681/06.webp",
+    "/content/photos/32305966681/07.webp",
+    "/content/photos/32305966681/08.webp"
+  ],
+  "condition": "Fine",
+  "binding": "Hardcover",
+  "first_edition": true,
+  "signed": "Signed by Author(s)",
+  "publisher": "Heinemann, London",
+  "year": "1965",
+  "edition": "1st Edition",
+  "illustrator": "",
+  "dust_jacket": "Fine",
+  "description": "First edition, first printing, 1965 Heinemann London with attached (removable) autograph of Le Carre on the ffep. Very good dust jacket (not price clipped) on black boards with usual faded spine. No inscriptions. See photos.",
+  "categories": [
+    "first editions",
+    "Vintage Books"
+  ],
+  "other_details": [
+    {
+      "label": "Language",
+      "value": "English"
+    },
+    {
+      "label": "Printing",
+      "value": "1st Printing"
+    }
+  ],
+  "inventory_number": "6"
+}

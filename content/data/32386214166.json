@@ -1,0 +1,51 @@
+{
+  "title": "Two Tales: Rip Van Winkle and The Legend of Sleepy Hollow",
+  "author": "Washington Irving",
+  "price": 30,
+  "available": true,
+  "abebooks_url": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32386214166",
+  "photos": [
+    "/content/photos/32386214166/01.webp",
+    "/content/photos/32386214166/02.webp",
+    "/content/photos/32386214166/03.webp",
+    "/content/photos/32386214166/04.webp",
+    "/content/photos/32386214166/05.webp",
+    "/content/photos/32386214166/06.webp",
+    "/content/photos/32386214166/07.webp",
+    "/content/photos/32386214166/08.webp"
+  ],
+  "condition": "Fine",
+  "binding": "Hardcover",
+  "first_edition": true,
+  "signed": "",
+  "publisher": "Pennyroyal Press",
+  "year": "1986",
+  "edition": "1st Edition",
+  "illustrator": "Barry Moser",
+  "dust_jacket": "Very Good",
+  "description": "!st. edition 1984. Hardcover with D/J covered in bookseller's plastic. As new condition apart from a bookplate and birthday dedication on ffep. Obviously not appreciated as appears unread. Two of Washington Irving's favourite tales superbly illustrated by the wonderful Barry Moser. See Henbane Books for my other offerings including the Arthur Rackham version of Rip Van Winkle. See photos.",
+  "categories": [
+    "Classics",
+    "Illustrated Books",
+    "Washington Irving"
+  ],
+  "other_details": [
+    {
+      "label": "Language",
+      "value": "English"
+    },
+    {
+      "label": "ISBN 13",
+      "value": "9780151922802"
+    },
+    {
+      "label": "ISBN 10",
+      "value": "0151922802"
+    },
+    {
+      "label": "Item weight",
+      "value": "453.592 grams"
+    }
+  ],
+  "inventory_number": "73"
+}

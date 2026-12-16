@@ -1,0 +1,43 @@
+{
+  "title": "Alice in Wonderland",
+  "author": "Lewis Carroll",
+  "price": 250,
+  "available": true,
+  "abebooks_url": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32462076485",
+  "photos": [
+    "/content/photos/32462076485/01.webp",
+    "/content/photos/32462076485/02.webp",
+    "/content/photos/32462076485/03.webp",
+    "/content/photos/32462076485/04.webp",
+    "/content/photos/32462076485/05.webp",
+    "/content/photos/32462076485/06.webp",
+    "/content/photos/32462076485/07.webp",
+    "/content/photos/32462076485/08.webp",
+    "/content/photos/32462076485/09.webp",
+    "/content/photos/32462076485/10.webp",
+    "/content/photos/32462076485/11.webp"
+  ],
+  "condition": "Very good",
+  "binding": "Hardcover",
+  "first_edition": false,
+  "signed": "",
+  "publisher": "Harper + Brothers, N.Y.",
+  "year": "1901",
+  "edition": "",
+  "illustrator": "Peter Newell",
+  "dust_jacket": "",
+  "description": "Alice in Wonderland illustrated by Peter Newell published by Harper. Not dated but 1901 (?) . Green boards faded on spine. No bumping or rubbing. Previous owner's inscription on front free end paper. Foxing on first couple of pages and back end paper. Good tight block. Tear and fingerprint at page 32. Colour illustration on cover repeated at beginning and black-and-white illustrations throughout. Rough cut edges at side and bottom. A very good copy of the book with the iconic illustrations Martin Gardiner used for his later Annotated Alice. See Henbane Books for my other offerings, particularly other Alice in Wonderland editions.",
+  "categories": [
+    "Alice in Wonderland",
+    "Childrens Books",
+    "Illustrated Books",
+    "Vintage Books"
+  ],
+  "other_details": [
+    {
+      "label": "Language",
+      "value": "English"
+    }
+  ],
+  "inventory_number": "110"
+}

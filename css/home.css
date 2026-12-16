@@ -1,0 +1,118 @@
+/* Henbane Books: page sections (every page); the hero rules apply to the home page only */
+
+.section { padding-block: var(--space-6); }
+.section__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-1) var(--space-3);
+  margin-bottom: var(--space-4);
+}
+.section__head p { margin: 0; color: var(--ink-soft); }
+.page-title { font-size: var(--step-4); }
+.hero + .section { padding-top: var(--space-4); }
+
+/* ---------- Hero: the witch flies in toward the name ---------- */
+.hero { padding-block: var(--space-3); overflow-x: clip; }
+
+.hero__inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  align-items: center;
+  gap: var(--space-3);
+  min-height: min(44rem, calc(100vh - 4.5rem));
+}
+
+.hero__title {
+  font-size: var(--step-hero);
+  line-height: 0.95;
+  letter-spacing: -0.01em;
+  margin-bottom: var(--space-4);
+}
+.hero__title span { display: block; }
+.hero__title span + span { padding-left: 0.9em; } /* the second line steps in, like a title page */
+
+.hero__lead {
+  font-size: var(--step-1);
+  line-height: 1.5;
+  max-width: 28rem;
+  margin-bottom: var(--space-2);
+}
+.hero__where { color: var(--ink-soft); max-width: 28rem; }
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
+  margin-top: var(--space-4);
+}
+
+.hero__witch {
+  margin: 0 0 0 -6%;
+  justify-self: end;
+  width: min(100%, 34rem);
+}
+
+@media (max-width: 56rem) {
+  .hero__inner { grid-template-columns: 1fr; min-height: 0; }
+  .hero__witch { order: -1; margin: 0 auto var(--space-2); width: min(78%, 22rem); justify-self: center; }
+  .hero__title span + span { padding-left: 0.6em; }
+}
+
+/* ---------- Collections (the one coloured band) ---------- */
+.collections { background: var(--petal); }
+
+.collection-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
+  column-gap: var(--space-5);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.collection-list a {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-2);
+  padding-block: 0.85rem;
+  border-bottom: 1px solid rgba(43, 39, 37, 0.16);
+  color: var(--ink);
+  text-decoration: none;
+}
+.collection-list__name { font-family: var(--font-display); font-size: var(--step-2); line-height: 1.15; }
+.collection-list a:hover .collection-list__name { color: var(--violet); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+
+/* ---------- All titles ---------- */
+.title-tools {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) auto;
+  align-items: end;
+  gap: var(--space-2) var(--space-3);
+  margin-bottom: var(--space-3);
+}
+.title-empty { font-style: italic; color: var(--ink-soft); }
+
+@media (max-width: 48rem) {
+  .title-tools { grid-template-columns: 1fr; }
+  }
+
+/* ---------- About ---------- */
+.about__inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: var(--space-5);
+}
+.about__inner h1 { margin-bottom: var(--space-3); }
+.about dl { margin: var(--space-4) 0 0; }
+.about dt { font-style: italic; color: var(--ink-soft); }
+.about dd { margin: 0 0 var(--space-2); max-width: var(--measure); }
+
+.about__poster { margin: 0; justify-self: end; width: 100%; max-width: 26rem; }
+.about__poster img { display: block; width: 100%; height: auto; }
+@media (max-width: 56rem) {
+  .about__inner { grid-template-columns: 1fr; gap: var(--space-4); }
+  .about__poster { justify-self: center; }
+}

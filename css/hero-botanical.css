@@ -1,0 +1,42 @@
+/* Faint henbane sprigs around the Shopfront hero. Each one runs off an edge of the hero
+   or tucks behind the Lately arrived box; none float in open space.
+   Drawn as line art from the plant itself: lobed leaves, the open flower with its
+   veined petals and dark eye, the flower in profile, and the arching stalks of seed cups. */
+
+.hero--botanical { position: relative; isolation: isolate; }
+.hero--botanical > .wrap { position: relative; z-index: 1; }
+
+.botanical {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+.botanical__field {
+  position: relative;
+  height: 100%;
+  max-width: var(--wrap);
+  margin-inline: auto;
+}
+
+.sprig {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  width: var(--w);
+  height: auto;
+  overflow: visible;
+  transform: translate(-50%, -50%) rotate(var(--r, 0deg));
+  color: rgb(74 34 69 / 0.12);   /* violet, flowers and seed stalks */
+}
+.sprig--leaf { color: rgb(43 39 37 / 0.085); }   /* warm ink, leaves */
+
+@media (max-width: 56rem) {
+  .sprig--wide { display: none; }
+  .sprig { width: calc(var(--w) * 0.62); }
+}
+
+@media print {
+  .botanical { display: none; }
+}

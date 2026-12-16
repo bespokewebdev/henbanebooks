@@ -1,0 +1,42 @@
+{
+  "title": "Breakfast of Champions",
+  "author": "Kurt Vonnegut",
+  "price": 125,
+  "available": true,
+  "abebooks_url": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32577722410",
+  "photos": [
+    "/content/photos/32577722410/01.webp",
+    "/content/photos/32577722410/02.webp",
+    "/content/photos/32577722410/03.webp",
+    "/content/photos/32577722410/04.webp",
+    "/content/photos/32577722410/05.webp",
+    "/content/photos/32577722410/06.webp",
+    "/content/photos/32577722410/07.webp",
+    "/content/photos/32577722410/08.webp",
+    "/content/photos/32577722410/09.webp",
+    "/content/photos/32577722410/10.webp",
+    "/content/photos/32577722410/11.webp"
+  ],
+  "condition": "Very good",
+  "binding": "Hardcover",
+  "first_edition": true,
+  "signed": "Signed by Author(s)",
+  "publisher": "Jonathan Cape, London",
+  "year": "1973",
+  "edition": "1st Edition",
+  "illustrator": "Kurt Vonnegut",
+  "dust_jacket": "Very Good",
+  "description": "First UK edition . Grey/green boards, full dust jacket not price clipped but clipped at all four corners. Previous owner'sname. Overall in very good condition with an original autograph of Vonnegut on an envelope fixed to the front free end paper by removable tape and illustrations by him throughout. See photos.",
+  "categories": [
+    "first editions",
+    "Illustrated Books",
+    "Signed Books"
+  ],
+  "other_details": [
+    {
+      "label": "Language",
+      "value": "English"
+    }
+  ],
+  "inventory_number": "169"
+}

@@ -1,0 +1,57 @@
+{
+  "title": "The Lord of the Rings",
+  "author": "Tolkien, J. R. R.",
+  "price": 300,
+  "available": true,
+  "abebooks_url": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32577725417",
+  "photos": [
+    "/content/photos/32577725417/01.webp",
+    "/content/photos/32577725417/02.webp",
+    "/content/photos/32577725417/03.webp",
+    "/content/photos/32577725417/04.webp",
+    "/content/photos/32577725417/05.webp",
+    "/content/photos/32577725417/06.webp",
+    "/content/photos/32577725417/07.webp",
+    "/content/photos/32577725417/08.webp",
+    "/content/photos/32577725417/09.webp",
+    "/content/photos/32577725417/10.webp"
+  ],
+  "condition": "As new",
+  "binding": "Hardcover",
+  "first_edition": false,
+  "signed": "",
+  "publisher": "George Allen and Unwin, London",
+  "year": "1984",
+  "edition": "5th or later Edition, Special Edition",
+  "illustrator": "",
+  "dust_jacket": "",
+  "description": "This delux edition has all three volumes published in one book on Indian paper and housed in a black box . Black boards with embossed illustration on front. In as new condition. See photos.",
+  "categories": [
+    "Childrens Books",
+    "Classics",
+    "Tolkien"
+  ],
+  "other_details": [
+    {
+      "label": "Language",
+      "value": "English"
+    },
+    {
+      "label": "ISBN 13",
+      "value": "9780048230911"
+    },
+    {
+      "label": "ISBN 10",
+      "value": "004823091X"
+    },
+    {
+      "label": "Series",
+      "value": "Book 2 of 2: Lord of the Rings"
+    },
+    {
+      "label": "Item weight",
+      "value": "1 gram"
+    }
+  ],
+  "inventory_number": "170"
+}

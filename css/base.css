@@ -1,0 +1,112 @@
+/* Henbane Books: base styles (reset, typography, links, buttons, layout helpers) */
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html {
+  font-size: 112.5%; /* 18px */
+  -webkit-text-size-adjust: 100%;
+  scroll-padding-top: 5.5rem; /* clear the sticky header when jumping to a section */
+}
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-text);
+  font-size: var(--step-0);
+  font-optical-sizing: auto;
+  line-height: 1.6;
+  text-rendering: optimizeLegibility;
+  font-kerning: normal;
+  font-variant-numeric: oldstyle-nums proportional-nums;
+}
+
+img { display: block; max-width: 100%; height: auto; }
+
+h1, h2, h3, h4 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 400;
+  line-height: 1.08;
+  color: var(--ink);
+}
+h2 { font-size: var(--step-3); }
+h3 { font-size: var(--step-2); }
+
+p { margin: 0 0 var(--space-2); max-width: var(--measure); }
+p:last-child { margin-bottom: 0; }
+
+::selection { background: var(--petal); color: var(--ink); }
+
+a {
+  color: var(--violet);
+  text-decoration-line: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+a:hover { color: var(--violet-deep); text-decoration-thickness: 2px; }
+
+:focus-visible {
+  outline: 3px solid var(--violet);
+  outline-offset: 3px;
+  border-radius: var(--radius);
+}
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.skip-link {
+  position: absolute;
+  left: var(--gutter);
+  top: -3rem;
+  z-index: 20;
+  padding: 0.5rem 1rem;
+  background: var(--violet);
+  color: var(--paper);
+}
+.skip-link:focus { top: 0.75rem; }
+
+.wrap {
+  width: 100%;
+  max-width: var(--wrap);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+/* Buttons: one solid action, one quiet text action */
+.button {
+  display: inline-block;
+  padding: 0.7em 1.25em 0.75em;
+  border: 1px solid var(--violet);
+  border-radius: var(--radius);
+  background: var(--violet);
+  color: var(--paper);
+  font-family: var(--font-text);
+  font-size: var(--step-0);
+  line-height: 1.2;
+  text-decoration: none;
+}
+.button:hover { background: var(--violet-deep); border-color: var(--violet-deep); color: var(--paper); }
+
+.button--quiet {
+  background: transparent;
+  color: var(--violet);
+}
+.button--quiet:hover { background: var(--violet); color: var(--paper); }
+.button--small { font-size: var(--step--1); padding: 0.45em 0.95em 0.5em; }
+.button--back::before { content: "\2190"; margin-right: 0.45em; }
+
+.price {
+  font-variant-numeric: lining-nums tabular-nums;
+  white-space: nowrap;
+}

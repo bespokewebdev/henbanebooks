@@ -1,0 +1,59 @@
+---
+layout: base.njk
+permalink: /titles/
+title: "All titles | Henbane Books"
+description: "Every book from Henbane Books, A to Z by title, with prices in Australian dollars. Each title opens its page, with photos and a link to buy it on AbeBooks."
+extraJs: [titles.js]
+---
+    <section class="section" id="titles" aria-labelledby="titles-title">
+      <div class="wrap">
+        <div class="section__head">
+          <h1 class="page-title" id="titles-title">All titles</h1>
+        </div>
+
+        <div class="title-tools">
+          <div class="field">
+            <label for="title-search">Search titles and authors</label>
+            <input id="title-search" type="search" autocomplete="off" placeholder="For example, Rackham or Peter Pan">
+          </div>
+          <div class="field">
+            <label for="title-collection">Collection</label>
+            <select id="title-collection">
+              <option value="">All collections</option>
+              {%- for c in catalogue.collections %}
+              <option value="{{ c.slug }}">{{ c.name }}</option>
+              {%- endfor %}
+            </select>
+          </div>
+        </div>
+
+        <ul class="letter-index" aria-label="Jump to letter">
+        {%- for l in catalogue.letterIndex %}
+          {%- if l.present %}
+          <li><a href="#letter-{{ l.id }}" data-letter="{{ l.letter }}">{{ l.letter }}</a></li>
+          {%- else %}
+          <li><span aria-hidden="true">{{ l.letter }}</span></li>
+          {%- endif %}
+        {%- endfor %}
+        </ul>
+
+        <p class="title-empty" id="title-empty" hidden>No books match that search. Try fewer words, or choose All collections.</p>
+
+        <div class="letter-groups">
+        {%- for group in catalogue.letters %}
+          <section class="letter-group" id="letter-{{ group.id }}" data-letter="{{ group.letter }}" aria-labelledby="letter-{{ group.id }}-head">
+            <h2 class="letter-group__head" id="letter-{{ group.id }}-head">{{ group.letter }}</h2>
+            <ol class="title-list">
+            {%- for book in group.books %}
+              <li class="title-row" data-tags="{% for c in book.collections %}{{ c.slug }} {% endfor %}">
+                <span class="title-row__title"><a href="{{ book.path }}">{{ book.title }}</a></span>
+                <span class="title-row__by">{{ book.rowBy }}</span>
+                <span class="price">{{ book.priceText }}</span>
+              </li>
+            {%- endfor %}
+            </ol>
+          </section>
+        {%- endfor %}
+        </div>
+      </div>
+    </section>

@@ -1,0 +1,7 @@
+/workspace
+.DS_Store
+node_modules/
+_site/
+.cache/
+npm-debug.log*
+.env

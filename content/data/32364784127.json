@@ -1,0 +1,37 @@
+{
+  "title": "Patrick White – A Life",
+  "author": "David Marr",
+  "price": 75,
+  "available": true,
+  "abebooks_url": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32364784127",
+  "photos": [
+    "/content/photos/32364784127/01.webp",
+    "/content/photos/32364784127/02.webp",
+    "/content/photos/32364784127/03.webp",
+    "/content/photos/32364784127/04.webp",
+    "/content/photos/32364784127/05.webp",
+    "/content/photos/32364784127/06.webp",
+    "/content/photos/32364784127/07.webp"
+  ],
+  "condition": "Near fine",
+  "binding": "Hardcover",
+  "first_edition": true,
+  "signed": "",
+  "publisher": "Random House, Sydney",
+  "year": "1991",
+  "edition": "1st Edition, Special Edition",
+  "illustrator": "",
+  "dust_jacket": "",
+  "description": "Delux Edition in blue leather. with gold embossing on front and spine . Blue slipcase. previous owner's name whited-out out on title page. 727 pages with maps and photos.Out of series copy of limited edition of 100 copies with no signiture.",
+  "categories": [
+    "Australiana",
+    "Nobel Prize winner's books"
+  ],
+  "other_details": [
+    {
+      "label": "Language",
+      "value": "English"
+    }
+  ],
+  "inventory_number": "60"
+}

@@ -1,0 +1,118 @@
+// Henbane Books: everything the pages show, built from the files in content/.
+// Runs only when the site is built. Book data is never sent to the browser as JSON:
+// every page is written out as finished HTML.
+//
+//   content/data/*.json        one file per book (edited on the admin page)
+//   content/photos/            book photos (1200 px WebP, uploaded on the admin page)
+//   content/site.json          Rod's email and his "Some available titles" picks
+//   content/collections.json   collection names and the AbeBooks categories behind them
+import fs from "node:fs";
+import path from "node:path";
+
+const CONTENT = "content";
+const RECENT_COUNT = 8;
+const readJson = (file) => JSON.parse(fs.readFileSync(file, "utf8"));
+const text = (v) => (v == null ? "" : String(v).trim());
+const sentence = (s) => (s ? s.charAt(0).toUpperCase() + s.slice(1) + "." : "");
+const aud = (n) => "A$" + Number(n).toLocaleString("en-AU", { minimumFractionDigits: Number.isInteger(Number(n)) ? 0 : 2, maximumFractionDigits: 2 });
+const plain = (s) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/&/g, " and ").replace(/['’]/g, "");
+const slugify = (s, max = 60) => {
+  const slug = plain(s).replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+  return slug.length <= max ? slug : slug.slice(0, max).replace(/-[^-]*$/, "");
+};
+// A to Z ignores a leading "The", "A" or "An", accents and punctuation
+const sortKey = (title) => plain(title).replace(/^(the|a|an)\s+/, "").replace(/[^a-z0-9 ]+/g, " ").replace(/\s+/g, " ").trim();
+// The AbeBooks listing number is the long number in the book's AbeBooks address
+const listingNumber = (url) => (text(url).match(/(\d{6,})(?!.*\d{6,})/) || [])[1] || "";
+
+// Width and height from a WebP file's header, so photos don't make the page jump as they load
+function webpSize(file) {
+  try {
+    const fd = fs.openSync(file, "r"); const b = Buffer.alloc(30); fs.readSync(fd, b, 0, 30, 0); fs.closeSync(fd);
+    if (b.toString("ascii", 0, 4) !== "RIFF" || b.toString("ascii", 8, 12) !== "WEBP") return {};
+    const chunk = b.toString("ascii", 12, 16);
+    if (chunk === "VP8X") return { width: 1 + b.readUIntLE(24, 3), height: 1 + b.readUIntLE(27, 3) };
+    if (chunk === "VP8 ") return { width: b.readUInt16LE(26) & 0x3fff, height: b.readUInt16LE(28) & 0x3fff };
+    if (chunk === "VP8L") { const bits = b.readUInt32LE(21); return { width: (bits & 0x3fff) + 1, height: ((bits >> 14) & 0x3fff) + 1 }; }
+  } catch { /* missing or unreadable photo: shown without a size */ }
+  return {};
+}
+
+function toBook(raw, file, collections) {
+  const id = listingNumber(raw.abebooks_url);
+  const title = text(raw.title);
+  if (!id || !title) { console.warn(`[catalogue] skipped ${file}: it needs a title and an AbeBooks link`); return null; }
+  const year = text(raw.year), publisher = text(raw.publisher), illustrator = text(raw.illustrator), signed = text(raw.signed);
+  const by = text(raw.author) || (illustrator ? `Illustrated by ${illustrator}` : "");
+  const format = [text(raw.binding), raw.first_edition ? "first edition" : "", signed ? (signed.startsWith("Inscribed") ? "inscribed" : "signed") : ""]
+    .filter(Boolean).join(", ");
+  const photos = (raw.photos || []).map(text).filter(Boolean)
+    .map((src) => ({ src: src.startsWith("/") ? src : "/" + src, ...webpSize(path.join(".", src)) }));
+  const key = sortKey(title);
+  const first = key.charAt(0).toUpperCase();
+  const price = Number(raw.price);
+  const book = {
+    file, id, title, by,
+    available: raw.available !== false && Number.isFinite(price),
+    abebooks: text(raw.abebooks_url),
+    path: `/books/${slugify(title) || "book"}-${id}/`,
+    photos,
+    cover: photos[0]?.src || "",
+    priceText: Number.isFinite(price) ? aud(price) : "",
+    shelfBy: [by, publisher.split(",")[0], year].filter(Boolean).join(", "),
+    rowBy: [by, year].filter(Boolean).join(", "),
+    meta: [[publisher, year].filter(Boolean).join(", "), [sentence(format), sentence(text(raw.condition))].filter(Boolean).join(" ")].filter(Boolean),
+    details: [
+      ["Publisher", publisher], ["Year", year], ["Binding", text(raw.binding)], ["Edition", text(raw.edition)],
+      ["Condition", text(raw.condition)], ["Dust jacket", text(raw.dust_jacket)], ["Illustrator", illustrator], ["Signed", signed],
+      ...(raw.other_details || []).map((d) => [text(d.label), text(d.value)]),
+      ["Inventory number", text(raw.inventory_number)],
+    ].filter(([label, value]) => label && value).map(([label, value]) => ({ label, value })),
+    description: text(raw.description).split(/\n\s*\n|\n/).map((p) => p.trim()).filter(Boolean),
+    sortKey: key,
+    letter: /[A-Z]/.test(first) ? first : "#",
+  };
+  const categories = (raw.categories || []).map(text);
+  book.collections = collections.filter((c) =>
+    c.categories.some((cat) => categories.includes(cat)) ||
+    (c.includes.includes("first_edition") && raw.first_edition === true) ||
+    (c.includes.includes("signed") && Boolean(signed)))
+    .map(({ slug, name }) => ({ slug, name }));
+  book.summary = [`${title}${by ? `, ${by}` : ""}`, book.meta.join(" "), book.available ? `${book.priceText} at Henbane Books.` : ""]
+    .filter(Boolean).join(". ").replace(/\.\./g, ".").slice(0, 300);
+  return book;
+}
+
+export default function () {
+  const site = readJson(path.join(CONTENT, "site.json"));
+  const collections = (readJson(path.join(CONTENT, "collections.json")).collections || [])
+    .map((c) => ({ name: text(c.name), slug: slugify(text(c.name)), categories: (c.categories || []).map(text), includes: c.includes || [] }))
+    .filter((c) => c.name && c.slug);
+  const dir = path.join(CONTENT, "data");
+  const all = fs.readdirSync(dir).filter((f) => f.endsWith(".json")).sort()
+    .map((f) => { try { return toBook(readJson(path.join(dir, f)), path.basename(f, ".json"), collections); }
+                   catch (e) { console.warn(`[catalogue] skipped ${f}: ${e.message}`); return null; } })
+    .filter(Boolean)
+    .sort((a, b) => a.sortKey.localeCompare(b.sortKey) || a.title.localeCompare(b.title));
+
+  // Two files for the same AbeBooks listing would make two pages at one address: keep the first
+  const seen = new Set();
+  const unique = all.filter((b) => (seen.has(b.id) ? (console.warn(`[catalogue] skipped ${b.file}: same AbeBooks listing as another book`), false) : seen.add(b.id)));
+  const books = unique.filter((b) => b.available);              // only books for sale are listed
+  const byFile = new Map(books.map((b) => [b.file, b]));
+
+  // Newest first: AbeBooks listing numbers go up over time
+  const recent = [...books].sort((a, b) => Number(b.id) - Number(a.id)).slice(0, RECENT_COUNT);
+  const featured = (site.featured || []).map((f) => byFile.get(String(f))).filter(Boolean);
+  const listed = collections.filter((c) => books.some((b) => b.collections.some((bc) => bc.slug === c.slug)))
+    .map(({ slug, name }) => ({ slug, name }));
+
+  const order = ["#", ..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"];
+  const letters = order.map((letter) => ({ letter, id: letter === "#" ? "num" : letter, books: books.filter((b) => b.letter === letter) }))
+    .filter((g) => g.books.length);
+  const present = new Set(letters.map((g) => g.letter));
+  const letterIndex = order.filter((l) => l !== "#" || present.has("#"))
+    .map((letter) => ({ letter, id: letter === "#" ? "num" : letter, present: present.has(letter) }));
+
+  return { site, all: unique, books, recent, featured, collections: listed, letters, letterIndex, year: new Date().getFullYear() };
+}

@@ -1,0 +1,55 @@
+{
+  "title": "The Hobbit",
+  "author": "Michael Hague",
+  "price": 45,
+  "available": true,
+  "abebooks_url": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32381846409",
+  "photos": [
+    "/content/photos/32381846409/01.webp",
+    "/content/photos/32381846409/02.webp",
+    "/content/photos/32381846409/03.webp",
+    "/content/photos/32381846409/04.webp",
+    "/content/photos/32381846409/05.webp",
+    "/content/photos/32381846409/06.webp",
+    "/content/photos/32381846409/07.webp",
+    "/content/photos/32381846409/08.webp",
+    "/content/photos/32381846409/09.webp",
+    "/content/photos/32381846409/10.webp",
+    "/content/photos/32381846409/11.webp",
+    "/content/photos/32381846409/12.webp"
+  ],
+  "condition": "Near fine",
+  "binding": "Soft cover",
+  "first_edition": true,
+  "signed": "",
+  "publisher": "Unwin, London",
+  "year": "1987",
+  "edition": "1st Edition",
+  "illustrator": "Michael Hague",
+  "dust_jacket": "",
+  "description": "First paperback edition. 290 pages. Wonderfully illustrated throughout. Previous owner\"s bookmark on first page. ffep posssibly removed (if so very neatly). Presently covered in Booksellers plastic. One corner slightly bumped. See photos . See HENBANE BOOKS for my other offerings.",
+  "categories": [
+    "Hague",
+    "Illustrated Books",
+    "Tolkien"
+  ],
+  "other_details": [
+    {
+      "label": "Language",
+      "value": "English"
+    },
+    {
+      "label": "ISBN 13",
+      "value": "9780048233806"
+    },
+    {
+      "label": "ISBN 10",
+      "value": "0048233803"
+    },
+    {
+      "label": "Item weight",
+      "value": "1 gram"
+    }
+  ],
+  "inventory_number": "71"
+}

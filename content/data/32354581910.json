@@ -1,0 +1,51 @@
+{
+  "title": "Mr. Bliss",
+  "author": "Tolkien, J. R. R",
+  "price": 60,
+  "available": true,
+  "abebooks_url": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32354581910",
+  "photos": [
+    "/content/photos/32354581910/01.webp",
+    "/content/photos/32354581910/02.webp",
+    "/content/photos/32354581910/03.webp",
+    "/content/photos/32354581910/04.webp",
+    "/content/photos/32354581910/05.webp",
+    "/content/photos/32354581910/06.webp",
+    "/content/photos/32354581910/07.webp",
+    "/content/photos/32354581910/08.webp"
+  ],
+  "condition": "As new",
+  "binding": "Hardcover",
+  "first_edition": true,
+  "signed": "",
+  "publisher": "Allen & Unwin, London",
+  "year": "1982",
+  "edition": "1st Edition",
+  "illustrator": "Tolkien",
+  "dust_jacket": "As New",
+  "description": "hardcover with illustrated dust jacket over cream boards. No marks or inscriptions except Booksellers's stamp. Illustrated throughout by Tolkien. Very good condition – looks unread.",
+  "categories": [
+    "Childrens Books",
+    "Illustrated Books",
+    "Tolkien"
+  ],
+  "other_details": [
+    {
+      "label": "Language",
+      "value": "English"
+    },
+    {
+      "label": "ISBN 13",
+      "value": "9780048232151"
+    },
+    {
+      "label": "ISBN 10",
+      "value": "0048232157"
+    },
+    {
+      "label": "Item weight",
+      "value": "290 grams"
+    }
+  ],
+  "inventory_number": "52"
+}
