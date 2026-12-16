@@ -1,0 +1,23 @@
+{
+  "title": "A test",
+  "author": "Cohen",
+  "price": 100,
+  "available": true,
+  "abebooks_url": "https://www.abebooks.com/first-edition/Great-Gatsby-F-Scott-Fitzgerald-Chatto/32577644253/bd",
+  "photos": [
+    "/content/photos/linen.webp"
+  ],
+  "condition": "Near fine",
+  "binding": "Hardcover",
+  "first_edition": true,
+  "signed": "Signed by Author(s)",
+  "publisher": "Cohen",
+  "year": "2026",
+  "edition": "First",
+  "illustrator": "Cohen",
+  "dust_jacket": "As New",
+  "description": "a good book",
+  "categories": [],
+  "other_details": [],
+  "inventory_number": "99"
+}
