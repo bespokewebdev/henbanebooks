@@ -5,8 +5,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
   <title>Henbane Books: admin</title>
-  <!-- Hide "Sign In with GitHub": it needs a login helper this site doesn't use. Rod signs in with the access token. -->
-  <style>button[data-label^="Sign In with"] { display: none !important; }</style>
+  <!-- Hide "Sign In with GitHub": it needs a login helper this site doesn't use. The site owner signs in with the access token. -->
+  <style>
+    button[data-label^="Sign In with"] { display: none !important; }
+
+    /* Access token sign-in: swap Sveltia's technical instructions for one plain sentence.
+       To change the wording, edit the "content" line below. */
+    dialog .body:has(input[aria-label="Personal Access Token"]) { font-size: 0; }
+    dialog .body:has(input[aria-label="Personal Access Token"]) > a { display: none; }
+    dialog .body:has(input[aria-label="Personal Access Token"])::before {
+      content: "Paste the access token from Cohen\2019s email into the box below, then press Sign In.";
+      display: block;
+      font-size: 15px;
+      line-height: 21px;
+    }
+    dialog .body:has(input[aria-label="Personal Access Token"]) .input-outer { font-size: 15px; }
+  </style>
 </head>
 <body>
   <!-- Sveltia CMS, pinned to one version so the admin page never changes by itself.

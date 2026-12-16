@@ -48,7 +48,7 @@
       if (letterLink) letterLink.classList.toggle("is-empty", !visible);
     });
 
-    // Rod never shows how many books there are, so no running count here;
+    // The site never shows how many books there are, so no running count here;
     // the empty message below covers a search with no matches.
     if (empty) empty.hidden = shown !== 0;
   }

@@ -234,7 +234,7 @@
 .field select:focus-visible { outline-offset: 1px; }
 
 /* ---------- Site footer ---------- */
-/* Footer: contact (Rod's email) on every page, then the small print */
+/* Footer: contact email on every page, then the small print */
 .site-footer {
   background: var(--violet);
   color: var(--paper);

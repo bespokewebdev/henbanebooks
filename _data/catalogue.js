@@ -4,7 +4,7 @@
 //
 //   content/data/*.json        one file per book (edited on the admin page)
 //   content/photos/            book photos (1200 px WebP, uploaded on the admin page)
-//   content/site.json          Rod's email and his "Some available titles" picks
+//   content/site.json          contact email and the "Some available titles" picks
 //   content/collections.json   collection names and the AbeBooks categories behind them
 import fs from "node:fs";
 import path from "node:path";

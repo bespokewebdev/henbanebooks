@@ -27,3 +27,9 @@ npm start
 ```
 
 Then open http://localhost:8080.
+
+## Deploying
+
+- Pushes to `master` build and publish the site (Settings › Pages › Source: GitHub Actions).
+- The `github-pages` environment (Settings › Environments) only allows deployments from `master`.
+  If the branch is ever renamed, update that rule, the workflow (`.github/workflows/deploy.yml`) and `backend.branch` in `admin/config.yml`.

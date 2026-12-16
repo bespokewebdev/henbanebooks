@@ -1,4 +1,4 @@
-/* Classic hero with a box of available titles underneath, chosen by Rod in the admin page.
+/* Classic hero with a box of available titles underneath, chosen on the admin page.
    The witch flies low over the top edge of the box, as she sat on the corner of the Shopfront box. */
 
 .hero--shelf { padding-block: var(--space-3) var(--space-4); }
