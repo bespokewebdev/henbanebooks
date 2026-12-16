@@ -1,0 +1,24 @@
+{
+  "title": "Book test",
+  "author": "Cohen",
+  "price": 10,
+  "available": true,
+  "abebooks_url": ".",
+  "photos": [
+    "https://picsum.photos/id/14/1920/1280.webp",
+    "https://picsum.photos/id/350/1920/1280.webp"
+  ],
+  "condition": "As new",
+  "binding": "",
+  "first_edition": true,
+  "signed": "",
+  "publisher": "Cohen",
+  "year": "2026",
+  "edition": "",
+  "illustrator": "",
+  "dust_jacket": "",
+  "description": "Test description",
+  "categories": [],
+  "other_details": [],
+  "inventory_number": "10"
+}
