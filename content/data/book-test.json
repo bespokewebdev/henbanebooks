@@ -6,7 +6,9 @@
   "abebooks_url": ".",
   "photos": [
     "https://picsum.photos/id/14/1920/1280.webp",
-    "https://picsum.photos/id/350/1920/1280.webp"
+    "https://picsum.photos/id/350/1920/1280.webp",
+    "/content/photos/book-test/alpine.webp",
+    "/content/photos/book-test/grove.webp"
   ],
   "condition": "As new",
   "binding": "",
