@@ -31,6 +31,8 @@ media_libraries:
           quality: 40
           width: 1200
           height: 1200
+  # no stock-photo sites in the photo picker: only the shop's own photos are used
+  stock_assets: false
 
 slug:
   encoding: ascii
@@ -80,6 +82,7 @@ collections:
         widget: image
         multiple: true
         required: false
+        choose_url: false
         hint: The first photo is the one shown in lists.
       - name: condition
         label: Condition
@@ -145,7 +148,7 @@ collections:
             collection: books
             value_field: "{{slug}}"
             search_fields: [title, author]
-            display_fields: [title]
+            display_fields: ["{{title}}, A${{price}}"]
             multiple: true
             required: false
             max: 3

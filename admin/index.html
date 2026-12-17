@@ -20,6 +20,10 @@
       line-height: 21px;
     }
     dialog .body:has(input[aria-label="Personal Access Token"]) .input-outer { font-size: 15px; }
+
+    /* "Some available titles" picks from existing books only: hide the quick "Add Book" and
+       "Edit Book" buttons, which would open a form for a brand-new book instead. */
+    button[data-label="Add \2068 Book\2069"], button[data-label="Edit \2068 Book\2069"] { display: none !important; }
   </style>
 </head>
 <body>
