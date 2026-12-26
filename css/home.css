@@ -100,6 +100,9 @@
   }
 
 /* ---------- About ---------- */
+/* At least a full screen tall, so the footer always sits below the fold: it no longer floats
+   halfway up a short page, and Contact in the menu visibly scrolls down to it */
+.about { min-height: 100vh; }
 .about__inner {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
