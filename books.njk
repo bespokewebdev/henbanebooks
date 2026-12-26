@@ -48,6 +48,8 @@ eleventyComputed:
               <span class="price">{{ book.priceText }}</span>
               {%- if book.abebooks %}
               <a class="button" href="{{ book.abebooks }}">View buying options</a>
+              {%- elif catalogue.site.email %}
+              <a class="button" href="mailto:{{ catalogue.site.email }}?subject={{ book.title | urlencode }}">Enquire about this book</a>
               {%- endif %}
             </div>
             {%- else %}

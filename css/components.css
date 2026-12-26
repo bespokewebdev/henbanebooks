@@ -164,21 +164,33 @@
   padding: 0;
   list-style: none;
 }
-.letter-index a,
+.letter-index button,
 .letter-index span {
   display: grid;
   place-items: center;
   min-width: 2.2rem;
   height: 2.2rem;
+  padding: 0 0.4rem;
   font-family: var(--font-display);
   font-size: var(--step-1);
-  text-decoration: none;
+  line-height: 1;
+  color: var(--violet);
+  background: none;
+  border: 0;
   border-radius: var(--radius);
 }
-.letter-index a:hover { background: var(--petal); color: var(--ink); }
+.letter-index button { cursor: pointer; }
+.letter-index button:hover { background: var(--petal); color: var(--ink); }
+.letter-index button[aria-pressed="true"] { background: var(--violet); color: var(--paper); }
 .letter-index span,
-.letter-index a.is-empty { color: #c9c2bb; }
-.letter-index a.is-empty { pointer-events: none; }
+.letter-index button:disabled { color: #c9c2bb; background: none; cursor: default; }
+
+/* A letter chosen: one heading for it, and the list shows every book under that letter
+   by title or by an author's surname, with the surname in bold */
+.letter-filter-head[hidden] { display: none; }
+.letter-groups.is-filtered .letter-group__head { display: none; }
+.letter-groups.is-filtered .letter-group { margin-bottom: 0; }
+.title-row__surname.is-match { font-weight: 700; color: var(--ink); }
 
 .letter-groups { columns: 1; column-gap: var(--space-5); }
 @media (min-width: 66rem) { .letter-groups { columns: 2; } }

@@ -26,6 +26,58 @@ const sortKey = (title) => plain(title).replace(/^(the|a|an)\s+/, "").replace(/[
 // The AbeBooks listing number is the long number in the book's AbeBooks address
 const listingNumber = (url) => (text(url).match(/(\d{6,})(?!.*\d{6,})/) || [])[1] || "";
 
+// Surnames for the A to Z letters on All titles, worked out from the Author field as it was typed on
+// AbeBooks: "Joseph Heller", "Heller, Joseph", "Rowling J K", "Sir W.S.GILBERT", "John Le Carre",
+// "Lewis Carroll/Charles Blackman", "J M. Barrie and Arthur Rackham.", "Charles Dickens, Arthur Rackham".
+// "Illus ..." parts name the illustrator, not an author, so they're left out; a body such as
+// "Methodist Church" goes under its first word.
+const PARTICLES = new Set(["de", "la", "le", "du", "da", "di", "del", "della", "der", "den", "van", "von"]);
+const HONORIFIC = /^(sir|dame|lady|lord|dr|rev|revd|mr|mrs|ms|prof)\.?$/i;
+const SUFFIX = /^(jr|jnr|snr|sr|ii|iii|iv)\.?$/i;
+const CORPORATE = /\b(church|committee|council|society|department|association|government|university|institute|library|board|commission|company)\b/i;
+const isInitials = (w) => w.split(".").filter(Boolean).every((p) => p.length === 1);
+const initialLetter = (s) => plain(s).replace(/[^a-z]/g, "").charAt(0).toUpperCase();
+
+function surnames(names) {
+  const out = [];
+  const person = (seg) => {
+    seg = seg.replace(/\((?:eds?|editors?|illus[a-z]*)\.?\)/gi, " ").replace(/\s+/g, " ").replace(/^[\s.,:]+|[\s.,:;]+$/g, "");
+    if (!seg || /^illus/i.test(seg)) return;
+    if (seg.includes(",")) {
+      const parts = seg.split(",").map((x) => x.trim()).filter(Boolean);
+      if (parts.length === 2 && !/\s/.test(parts[0])) return out.push(parts[0]);   // "Heller, Joseph"
+      return parts.forEach(person);                                              // "Dickens, Rackham"
+    }
+    if (CORPORATE.test(seg)) return out.push(seg);
+    const words = seg.replace(/\.(?=\S)/g, ". ").split(" ").filter(Boolean);
+    while (words.length > 1 && HONORIFIC.test(words[0])) words.shift();
+    while (words.length > 1 && SUFFIX.test(words[words.length - 1])) words.pop();
+    if (words.length > 1 && words.slice(1).every(isInitials) && !isInitials(words[0])) return out.push(words[0]);   // "Rowling J K"
+    let i = words.length - 1;
+    while (i > 1 && PARTICLES.has(words[i - 1].toLowerCase())) i--;            // "Le Carre", "De Dillmont"
+    out.push(words.slice(i).join(" ").replace(/\.$/, ""));
+  };
+  text(names).split(/\s*(?:;|\/|&|\band\b)\s*|(?<=[a-z]{2})\.\s+(?=[A-Z][a-z])/i).forEach((seg) => seg && person(seg));
+  return out.filter((n) => initialLetter(n));
+}
+
+// The "by" line split into pieces, each surname marked with its letter, so All titles can show it in bold
+function markSurnames(line, names) {
+  const lower = line.toLowerCase(), marks = [];
+  for (const n of names) {
+    const at = lower.indexOf(n.toLowerCase());
+    if (at !== -1 && !marks.some((m) => at < m.end && at + n.length > m.at)) marks.push({ at, end: at + n.length, letter: initialLetter(n) });
+  }
+  marks.sort((a, b) => a.at - b.at);
+  const parts = []; let pos = 0;
+  for (const m of marks) {
+    if (m.at > pos) parts.push({ text: line.slice(pos, m.at) });
+    parts.push({ text: line.slice(m.at, m.end), letter: m.letter }); pos = m.end;
+  }
+  if (pos < line.length) parts.push({ text: line.slice(pos) });
+  return parts;
+}
+
 // Width and height from a WebP file's header, so photos don't make the page jump as they load
 function webpSize(file) {
   try {
@@ -73,6 +125,11 @@ function toBook(raw, file, collections) {
     sortKey: key,
     letter: /[A-Z]/.test(first) ? first : "#",
   };
+  // A to Z: the book is under its title's first letter and under each author's surname
+  // (or the illustrator's, when there's no author)
+  const names = surnames(text(raw.author) || illustrator);
+  book.letters = [...new Set([book.letter, ...names.map(initialLetter)])];
+  book.rowByParts = [...markSurnames(by, names), ...(year ? [{ text: (by ? ", " : "") + year }] : [])];
   const categories = (raw.categories || []).map(text);
   book.collections = collections.filter((c) =>
     c.categories.some((cat) => categories.includes(cat)) ||
@@ -139,7 +196,7 @@ export default function () {
   const order = ["#", ..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"];
   const letters = order.map((letter) => ({ letter, id: letter === "#" ? "num" : letter, books: books.filter((b) => b.letter === letter) }))
     .filter((g) => g.books.length);
-  const present = new Set(letters.map((g) => g.letter));
+  const present = new Set(books.flatMap((b) => b.letters));
   const letterIndex = order.filter((l) => l !== "#" || present.has("#"))
     .map((letter) => ({ letter, id: letter === "#" ? "num" : letter, present: present.has(letter) }));
 

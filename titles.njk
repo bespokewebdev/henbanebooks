@@ -2,7 +2,7 @@
 layout: base.njk
 permalink: /titles/
 title: "All titles | Henbane Books"
-description: "Every book from Henbane Books, A to Z by title, with prices in Australian dollars. Each title opens its page, with photos and a link to buy it on AbeBooks."
+description: "Every book from Henbane Books, A to Z by title or author, with prices in Australian dollars. Each title opens its page, with photos and buying options."
 extraJs: [titles.js]
 ---
     <section class="section" id="titles" aria-labelledby="titles-title">
@@ -27,10 +27,11 @@ extraJs: [titles.js]
           </div>
         </div>
 
-        <ul class="letter-index" aria-label="Jump to letter">
+        <ul class="letter-index" aria-label="Titles and authors by letter">
+          <li><button type="button" class="letter-index__all" data-letter="" aria-pressed="true">All</button></li>
         {%- for l in catalogue.letterIndex %}
           {%- if l.present %}
-          <li><a href="#letter-{{ l.id }}" data-letter="{{ l.letter }}">{{ l.letter }}</a></li>
+          <li><button type="button" data-letter="{{ l.letter }}" aria-pressed="false">{{ l.letter }}</button></li>
           {%- else %}
           <li><span aria-hidden="true">{{ l.letter }}</span></li>
           {%- endif %}
@@ -39,15 +40,16 @@ extraJs: [titles.js]
 
         <p class="title-empty" id="title-empty" hidden>No books match that search. Try fewer words, or choose All collections.</p>
 
+        <h2 class="letter-group__head letter-filter-head" id="letter-filter-head" hidden></h2>
         <div class="letter-groups">
         {%- for group in catalogue.letters %}
           <section class="letter-group" id="letter-{{ group.id }}" data-letter="{{ group.letter }}" aria-labelledby="letter-{{ group.id }}-head">
             <h2 class="letter-group__head" id="letter-{{ group.id }}-head">{{ group.letter }}</h2>
             <ol class="title-list">
             {%- for book in group.books %}
-              <li class="title-row" data-tags="{% for c in book.collections %}{{ c.slug }} {% endfor %}">
+              <li class="title-row" data-letters="{{ book.letters | join(' ') }}" data-tags="{% for c in book.collections %}{{ c.slug }} {% endfor %}">
                 <span class="title-row__title"><a href="{{ book.path }}">{{ book.title }}</a></span>
-                <span class="title-row__by">{{ book.rowBy }}</span>
+                <span class="title-row__by">{% for p in book.rowByParts %}{% if p.letter %}<span class="title-row__surname" data-letter="{{ p.letter }}">{{ p.text }}</span>{% else %}{{ p.text }}{% endif %}{% endfor %}</span>
                 <span class="price">{{ book.priceText }}</span>
               </li>
             {%- endfor %}

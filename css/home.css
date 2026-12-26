@@ -96,7 +96,7 @@
 .title-empty { font-style: italic; color: var(--ink-soft); }
 
 @media (max-width: 48rem) {
-  .title-tools { grid-template-columns: 1fr; }
+  .title-tools { grid-template-columns: minmax(0, 1fr); }
   }
 
 /* ---------- About ---------- */

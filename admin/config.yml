@@ -76,7 +76,8 @@ collections:
       - name: abebooks_url
         label: Buying link
         widget: string
-        hint: "The book's page on AbeBooks, so it should start with https://www.abebooks.com. Open the book there, copy the address from the top of the browser and paste it here."
+        required: false
+        hint: "The book's page on AbeBooks, so it should start with https://www.abebooks.com. Open the book there, copy the address from the top of the browser and paste it here. For a book that isn't on AbeBooks, leave this empty: its page then shows an Enquire about this book button, which emails you."
       - name: photos
         label: Photos
         widget: image
