@@ -129,7 +129,11 @@ function toBook(raw, file, collections) {
   // (or the illustrator's, when there's no author)
   const names = surnames(text(raw.author) || illustrator);
   book.letters = [...new Set([book.letter, ...names.map(initialLetter)])];
-  book.rowByParts = [...markSurnames(by, names), ...(year ? [{ text: (by ? ", " : "") + year }] : [])];
+  // All titles also names the illustrator, unless the "by" line already does, so a search finds them
+  const drawnBy = surnames(illustrator);
+  const showIllustrator = Boolean(illustrator) && !(drawnBy.length && drawnBy.every((n) => plain(by).includes(plain(n))));
+  book.rowByParts = [...markSurnames(by, names), ...(showIllustrator ? [{ text: `${by ? ", illustrated" : "Illustrated"} by ${illustrator}` }] : []),
+    ...(year ? [{ text: (by ? ", " : "") + year }] : [])];
   const categories = (raw.categories || []).map(text);
   book.collections = collections.filter((c) =>
     c.categories.some((cat) => categories.includes(cat)) ||
@@ -187,9 +191,11 @@ export default function () {
   // AbeBooks listing number (those go up over time; all the books brought over from AbeBooks
   // arrived in one commit, so this keeps them in listing order).
   const added = addedTimes();
-  const recent = [...books].sort((a, b) => (added.get(b.file) || 0) - (added.get(a.file) || 0) || (Number(b.id) || 0) - (Number(a.id) || 0))
-    .slice(0, RECENT_COUNT);
   const featured = (site.featured || []).map((f) => byFile.get(String(f))).filter(Boolean);
+  // A book in the "Some available titles" box isn't shown again under Recently listed
+  const recent = books.filter((b) => !featured.includes(b))
+    .sort((a, b) => (added.get(b.file) || 0) - (added.get(a.file) || 0) || (Number(b.id) || 0) - (Number(a.id) || 0))
+    .slice(0, RECENT_COUNT);
   const listed = collections.filter((c) => books.some((b) => b.collections.some((bc) => bc.slug === c.slug)))
     .map(({ slug, name }) => ({ slug, name }));
 
