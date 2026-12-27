@@ -145,10 +145,18 @@
 }
 
 /* ---------- About ---------- */
-/* At least a full screen tall, so the footer always sits below the fold: it no longer floats
-   halfway up a short page, and Contact in the menu visibly scrolls down to it */
+/* Fills the screen below the menu bar (4.5rem), less a strip where the top of the footer shows,
+   so a short page isn't left blank and Contact in the menu still scrolls down */
 .about {
-    min-height: 85vh;
+    --peek: 3.5rem;
+    --room: calc(100vh - 4.5rem - 1px - var(--peek));
+    min-height: var(--room);
+    padding-block: var(--space-5);
+}
+@supports (height: 100svh) {
+    .about {
+        --room: calc(100svh - 4.5rem - 1px - var(--peek));
+    }
 }
 .about__inner {
     display: grid;
@@ -174,7 +182,8 @@
     margin: 0;
     justify-self: end;
     width: 100%;
-    max-width: 26rem;
+    /* the picture is nearly square: on a short screen it shrinks so the footer still shows */
+    max-width: clamp(14rem, calc((var(--room) - 2 * var(--space-5)) * 0.98), 26rem);
 }
 .about__poster img {
     display: block;
@@ -186,7 +195,15 @@
         grid-template-columns: 1fr;
         gap: var(--space-4);
     }
+    /* tablets: the picture sits under the text, so leave room for both */
     .about__poster {
         justify-self: center;
+        max-width: clamp(16rem, calc((var(--room) - 2 * var(--space-5) - 17rem) * 0.98), 26rem);
+    }
+}
+/* phones: the text and picture already fill the screen */
+@media (max-width: 36rem) {
+    .about__poster {
+        max-width: 26rem;
     }
 }
