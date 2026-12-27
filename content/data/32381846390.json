@@ -1,0 +1,45 @@
+{
+  "title": "Possum magic",
+  "author": "Mem Fox",
+  "price": 850,
+  "available": true,
+  "abebooks_url": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32381846390",
+  "photos": [
+    "/content/photos/32381846390/01.webp",
+    "/content/photos/32381846390/02.webp",
+    "/content/photos/32381846390/03.webp",
+    "/content/photos/32381846390/04.webp",
+    "/content/photos/32381846390/05.webp",
+    "/content/photos/32381846390/06.webp"
+  ],
+  "condition": "Very good",
+  "binding": "Hardcover",
+  "first_edition": false,
+  "signed": "Inscribed by Author(s)",
+  "publisher": "Omnibus Books, Adelaide",
+  "year": "1983",
+  "edition": "",
+  "illustrator": "Julie Vivas",
+  "dust_jacket": "",
+  "description": "A 1983 edition signed by both the author Mem Fox and the illustrator Julie Vivas. Very good condition – no other or inscriptions except the very rare signatures of both author and illustrator. See photos. See HENBANE BOOKS for my other offerings.",
+  "categories": [
+    "Australiana",
+    "Childrens Books",
+    "Illustrated Books"
+  ],
+  "other_details": [
+    {
+      "label": "Language",
+      "value": "English"
+    },
+    {
+      "label": "ISBN 13",
+      "value": "9780949641052"
+    },
+    {
+      "label": "ISBN 10",
+      "value": "0949641057"
+    }
+  ],
+  "inventory_number": "70"
+}
