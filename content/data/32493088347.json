@@ -1,0 +1,44 @@
+{
+  "title": "Alice in Wonderland",
+  "author": "Lewis Carroll",
+  "price": 170,
+  "available": true,
+  "abebooks_url": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32493088347",
+  "photos": [
+    "/content/photos/32493088347/01.webp",
+    "/content/photos/32493088347/02.webp",
+    "/content/photos/32493088347/03.webp",
+    "/content/photos/32493088347/04.webp",
+    "/content/photos/32493088347/05.webp",
+    "/content/photos/32493088347/06.webp",
+    "/content/photos/32493088347/07.webp",
+    "/content/photos/32493088347/08.webp",
+    "/content/photos/32493088347/09.webp",
+    "/content/photos/32493088347/10.webp"
+  ],
+  "condition": "Fine",
+  "binding": "Hardcover",
+  "first_edition": true,
+  "signed": "Signed by Illustrator(s)",
+  "publisher": "Holt Rinhart&Winston, N.Y.",
+  "year": "1985",
+  "edition": "1st Edition",
+  "illustrator": "Michael Hague",
+  "dust_jacket": "Fine",
+  "description": "Alice in Wonderland illustrated by the late Michael Hague and signed by him on the title page together with an original illustration of the Cheshire Cat. First edition Holt Reinhardt and Winston New York 1985. Dust jacket price clipped and at present covered in Bookseller's plastic. Blue boards with red spine. Excellent condition. Free postage. See photos and see Henbane Books for my other offerings particularly of Alice in Wonderland.",
+  "categories": [
+    "Alice in Wonderland",
+    "Childrens Books",
+    "Classics",
+    "first editions",
+    "Hague",
+    "Illustrated Books"
+  ],
+  "other_details": [
+    {
+      "label": "Language",
+      "value": "English"
+    }
+  ],
+  "inventory_number": "122"
+}

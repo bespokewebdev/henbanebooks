@@ -1,0 +1,41 @@
+{
+  "title": "Felicia",
+  "author": "Don Dunstan",
+  "price": 60,
+  "available": true,
+  "abebooks_url": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32550920239",
+  "photos": [
+    "/content/photos/32550920239/01.webp",
+    "/content/photos/32550920239/02.webp",
+    "/content/photos/32550920239/03.webp",
+    "/content/photos/32550920239/04.webp",
+    "/content/photos/32550920239/05.webp",
+    "/content/photos/32550920239/06.webp",
+    "/content/photos/32550920239/07.webp"
+  ],
+  "condition": "Good",
+  "binding": "Hardcover",
+  "first_edition": true,
+  "signed": "Inscribed by Author(s)",
+  "publisher": "Macmillan, Melbourne",
+  "year": "1981",
+  "edition": "1st Edition",
+  "illustrator": "",
+  "dust_jacket": "Good",
+  "description": "Black boards with full dust jacket at present covered in Booksellers's plastic. Original Biro signature of Don Dunstan on title page. Previous owner's name on front free end paper. Rubbed at bottom of spine. Pages toning slightly with age. Photos throughout. See photos.",
+  "categories": [
+    "Australian history",
+    "Australiana",
+    "first editions",
+    "Politics",
+    "Signed Books",
+    "South Australiana"
+  ],
+  "other_details": [
+    {
+      "label": "Language",
+      "value": "English"
+    }
+  ],
+  "inventory_number": "147"
+}

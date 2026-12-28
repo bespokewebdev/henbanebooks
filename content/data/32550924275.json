@@ -1,0 +1,40 @@
+{
+  "title": "The Collector",
+  "author": "John Fowles",
+  "price": 495,
+  "available": true,
+  "abebooks_url": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32550924275",
+  "photos": [
+    "/content/photos/32550924275/01.webp",
+    "/content/photos/32550924275/02.webp",
+    "/content/photos/32550924275/03.webp",
+    "/content/photos/32550924275/04.webp",
+    "/content/photos/32550924275/05.webp",
+    "/content/photos/32550924275/06.webp",
+    "/content/photos/32550924275/07.webp",
+    "/content/photos/32550924275/08.webp"
+  ],
+  "condition": "Fine",
+  "binding": "Hardcover",
+  "first_edition": true,
+  "signed": "Inscribed by Author(s)",
+  "publisher": "Little Brown, Boston",
+  "year": "1963",
+  "edition": "1st Edition",
+  "illustrator": "",
+  "dust_jacket": "Very Good",
+  "description": "Orange/brown boards with full dust jacket not price clipped. Very minor chipping at top of spine and discolouration on back edges. Personalised signature of John Fowles dated at Lyme Regis and fixed to title page with removable tape. A very good copy of this classic novel.See photos.",
+  "categories": [
+    "Classics",
+    "first editions",
+    "Signed Books",
+    "Vintage Books"
+  ],
+  "other_details": [
+    {
+      "label": "Language",
+      "value": "English"
+    }
+  ],
+  "inventory_number": "149"
+}

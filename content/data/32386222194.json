@@ -1,0 +1,56 @@
+{
+  "title": "Alice in Wonderland",
+  "author": "Carroll, Lewis; Illus Browne Anthony",
+  "price": 30,
+  "available": true,
+  "abebooks_url": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32386222194",
+  "photos": [
+    "/content/photos/32386222194/01.webp",
+    "/content/photos/32386222194/02.webp",
+    "/content/photos/32386222194/03.webp",
+    "/content/photos/32386222194/04.webp",
+    "/content/photos/32386222194/05.webp",
+    "/content/photos/32386222194/06.webp",
+    "/content/photos/32386222194/07.webp",
+    "/content/photos/32386222194/08.webp",
+    "/content/photos/32386222194/09.webp"
+  ],
+  "condition": "As new",
+  "binding": "Hardcover",
+  "first_edition": true,
+  "signed": "",
+  "publisher": "London; Julia MacRae Books",
+  "year": "1988",
+  "edition": "1st Edition",
+  "illustrator": "Anthony Browne",
+  "dust_jacket": "As New",
+  "description": "Red boards with excellent dust jacket covered in Booksellers plastic. No marks or bumps. Looks unread. See photos and see Henbane Books for my other offerings with more Alice in Wonderland illustrated editions to come.",
+  "categories": [
+    "Alice in Wonderland",
+    "Childrens Books",
+    "Illustrated Books"
+  ],
+  "other_details": [
+    {
+      "label": "Language",
+      "value": "English"
+    },
+    {
+      "label": "ISBN 13",
+      "value": "9780862033248"
+    },
+    {
+      "label": "ISBN 10",
+      "value": "0862033241"
+    },
+    {
+      "label": "Series",
+      "value": "Book 2 of 13: Walt Disney"
+    },
+    {
+      "label": "Item weight",
+      "value": "703.068 grams"
+    }
+  ],
+  "inventory_number": "75"
+}

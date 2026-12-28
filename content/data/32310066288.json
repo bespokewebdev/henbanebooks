@@ -1,0 +1,52 @@
+{
+  "title": "High Stakes",
+  "author": "Francis, Dick",
+  "price": 75,
+  "available": true,
+  "abebooks_url": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32310066288",
+  "photos": [
+    "/content/photos/32310066288/01.webp",
+    "/content/photos/32310066288/02.webp",
+    "/content/photos/32310066288/03.webp",
+    "/content/photos/32310066288/04.webp",
+    "/content/photos/32310066288/05.webp",
+    "/content/photos/32310066288/06.webp"
+  ],
+  "condition": "Good",
+  "binding": "Hardcover",
+  "first_edition": true,
+  "signed": "Signed by Author(s)",
+  "publisher": "Harper & Row, NY",
+  "year": "1976",
+  "edition": "1st Edition",
+  "illustrator": "",
+  "dust_jacket": "Good",
+  "description": "First US edition 1976. good condition. No marks or inscriptions. Has a tipped -in (removable) autograph of Dick Francis. dust jacket not price clipped but tear at bottom and chipped at top. Book has black boards and at present in plastic covering.",
+  "categories": [
+    "first editions",
+    "Vintage Books"
+  ],
+  "other_details": [
+    {
+      "label": "Language",
+      "value": "English"
+    },
+    {
+      "label": "ISBN 13",
+      "value": "9780060113070"
+    },
+    {
+      "label": "ISBN 10",
+      "value": "0060113073"
+    },
+    {
+      "label": "Dimensions",
+      "value": "20.066x13.716x2.794 cm"
+    },
+    {
+      "label": "Item weight",
+      "value": "408.233 grams"
+    }
+  ],
+  "inventory_number": "10"
+}

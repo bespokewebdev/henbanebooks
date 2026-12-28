@@ -1,0 +1,60 @@
+{
+  "title": "Peter Pan and Wendy",
+  "author": "Barrie, J. M.",
+  "price": 30,
+  "available": true,
+  "abebooks_url": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32323322774",
+  "photos": [
+    "/content/photos/32323322774/01.webp",
+    "/content/photos/32323322774/02.webp",
+    "/content/photos/32323322774/03.webp",
+    "/content/photos/32323322774/04.webp",
+    "/content/photos/32323322774/05.webp",
+    "/content/photos/32323322774/06.webp",
+    "/content/photos/32323322774/07.webp",
+    "/content/photos/32323322774/08.webp",
+    "/content/photos/32323322774/09.webp",
+    "/content/photos/32323322774/10.webp"
+  ],
+  "condition": "Fine",
+  "binding": "Hardcover",
+  "first_edition": false,
+  "signed": "",
+  "publisher": "Pavilion Books Ltd, London",
+  "year": "1988",
+  "edition": "",
+  "illustrator": "Foreman, Michael",
+  "dust_jacket": "Very Good",
+  "description": "Hard back edition with blue boards showing some shelf wear. Dust jacket chipped at top. Not Price clipped, no marks or inscriptions. A perfectly good reading copy. Free postage within Australia.",
+  "categories": [
+    "Childrens Books",
+    "Illustrated Books"
+  ],
+  "other_details": [
+    {
+      "label": "Language",
+      "value": "English"
+    },
+    {
+      "label": "ISBN 13",
+      "value": "9781851451791"
+    },
+    {
+      "label": "ISBN 10",
+      "value": "185145179X"
+    },
+    {
+      "label": "Printing",
+      "value": "5th or later Printing"
+    },
+    {
+      "label": "Dimensions",
+      "value": "1.27x19.685x24.765 cm"
+    },
+    {
+      "label": "Item weight",
+      "value": "1 gram"
+    }
+  ],
+  "inventory_number": "36"
+}

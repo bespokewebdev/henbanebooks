@@ -1,0 +1,44 @@
+{
+  "title": "The Three Muskateers",
+  "author": "Alexandre Dumas",
+  "price": 75,
+  "available": true,
+  "abebooks_url": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32323279693",
+  "photos": [
+    "/content/photos/32323279693/01.webp",
+    "/content/photos/32323279693/02.webp",
+    "/content/photos/32323279693/03.webp",
+    "/content/photos/32323279693/04.webp",
+    "/content/photos/32323279693/05.webp",
+    "/content/photos/32323279693/06.webp",
+    "/content/photos/32323279693/07.webp",
+    "/content/photos/32323279693/08.webp",
+    "/content/photos/32323279693/09.webp",
+    "/content/photos/32323279693/10.webp",
+    "/content/photos/32323279693/11.webp",
+    "/content/photos/32323279693/12.webp",
+    "/content/photos/32323279693/13.webp",
+    "/content/photos/32323279693/14.webp"
+  ],
+  "condition": "Very good",
+  "binding": "Hardcover",
+  "first_edition": true,
+  "signed": "",
+  "publisher": "Ward Lock, London",
+  "year": "",
+  "edition": "1st Edition",
+  "illustrator": "Photos from Film",
+  "dust_jacket": "",
+  "description": "Photoplay edition not dated but circa 1948 with colour and black and white illustrations from the star studded film starring Gene Kelly, Lana Turner, June Allyson,, van Heflin and other artists. Hard back of 128 pages with colour cover and black embossed spine. Corners rubbed and evidence of shelf wear. Previous owners name on the front free end paper. A good tight copy.",
+  "categories": [
+    "Illustrated Books",
+    "Vintage Books"
+  ],
+  "other_details": [
+    {
+      "label": "Language",
+      "value": "English"
+    }
+  ],
+  "inventory_number": "33"
+}

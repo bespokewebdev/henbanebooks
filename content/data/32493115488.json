@@ -1,0 +1,51 @@
+{
+  "title": "Alice in Wonderland",
+  "author": "Lewis Carroll",
+  "price": 325,
+  "available": true,
+  "abebooks_url": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32493115488",
+  "photos": [
+    "/content/photos/32493115488/01.webp",
+    "/content/photos/32493115488/02.webp",
+    "/content/photos/32493115488/03.webp",
+    "/content/photos/32493115488/04.webp",
+    "/content/photos/32493115488/05.webp",
+    "/content/photos/32493115488/06.webp",
+    "/content/photos/32493115488/07.webp",
+    "/content/photos/32493115488/08.webp",
+    "/content/photos/32493115488/09.webp",
+    "/content/photos/32493115488/10.webp",
+    "/content/photos/32493115488/11.webp",
+    "/content/photos/32493115488/12.webp",
+    "/content/photos/32493115488/13.webp",
+    "/content/photos/32493115488/14.webp",
+    "/content/photos/32493115488/15.webp",
+    "/content/photos/32493115488/16.webp",
+    "/content/photos/32493115488/17.webp"
+  ],
+  "condition": "Near fine",
+  "binding": "Hardcover",
+  "first_edition": true,
+  "signed": "",
+  "publisher": "Thomas Y Crowell, N.Y.",
+  "year": "",
+  "edition": "1st Edition",
+  "illustrator": "Moritz Kennel",
+  "dust_jacket": "Good",
+  "description": "Alice in Wonderland illustrated by Moritz Kennel in the distinctive \"1970\" style . First edition not dated .Thomas Crowell NY. Yellow boards with facsimile dust jacket at present covered in bookseller's plastic. No marks or inscriptions and the book is in excellent condition except back free end paper slightly creased and browned .See photos . Free postage and see Henbane Books for my other offerings especially of Alice in Wonderland.",
+  "categories": [
+    "Alice in Wonderland",
+    "Childrens Books",
+    "Classics",
+    "first editions",
+    "Illustrated Books",
+    "Vintage Books"
+  ],
+  "other_details": [
+    {
+      "label": "Language",
+      "value": "English"
+    }
+  ],
+  "inventory_number": "123"
+}

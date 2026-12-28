@@ -1,0 +1,41 @@
+{
+  "title": "Catcher in the Rye",
+  "author": "J D Salinger",
+  "price": 395,
+  "available": true,
+  "abebooks_url": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32332710072",
+  "photos": [
+    "/content/photos/32332710072/01.webp",
+    "/content/photos/32332710072/02.webp",
+    "/content/photos/32332710072/03.webp",
+    "/content/photos/32332710072/04.webp",
+    "/content/photos/32332710072/05.webp",
+    "/content/photos/32332710072/06.webp"
+  ],
+  "condition": "Near fine",
+  "binding": "Hardcover",
+  "first_edition": true,
+  "signed": "",
+  "publisher": "Little Brown, Boston",
+  "year": "1951",
+  "edition": "1st Edition",
+  "illustrator": "",
+  "dust_jacket": "",
+  "description": "This first edition re-printed in October 1951 three months after the initial publication in July 1951. Dark blue boards with gilt lettering on spine. No jacket. A bit browned throughout. No major shelfware or corner bumping and the text block firm. A very good overall copy at present in Booksellers's plastic. Inscription of Baronesss Maie Casey on front free end paper. She was an Australian pioneer aviator, poet, biographer and artist married to Lord Casey who was the Australian Governor General from 1965 to 1969 and a former ambassador to the US. Good association copy.",
+  "categories": [
+    "Australiana",
+    "first editions",
+    "Vintage Books"
+  ],
+  "other_details": [
+    {
+      "label": "Language",
+      "value": "English"
+    },
+    {
+      "label": "Printing",
+      "value": "5th or later Printing"
+    }
+  ],
+  "inventory_number": "44"
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Tales from Shakespeare",
+  "author": "Shakespeare",
+  "price": 135,
+  "available": true,
+  "abebooks_url": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32502441946",
+  "photos": [
+    "/content/photos/32502441946/01.webp",
+    "/content/photos/32502441946/02.webp",
+    "/content/photos/32502441946/03.webp",
+    "/content/photos/32502441946/04.webp",
+    "/content/photos/32502441946/05.webp",
+    "/content/photos/32502441946/06.webp",
+    "/content/photos/32502441946/07.webp",
+    "/content/photos/32502441946/08.webp",
+    "/content/photos/32502441946/09.webp"
+  ],
+  "condition": "Fair",
+  "binding": "Hardcover",
+  "first_edition": false,
+  "signed": "",
+  "publisher": "Dent& sons, London",
+  "year": "1958",
+  "edition": "",
+  "illustrator": "Arthur Rackham",
+  "dust_jacket": "Fair",
+  "description": "1958 edition of the 1957 first edition in the Children's illustrated Classics series by Dent and Sons London. Cream boards with blue decorations.Full dust jacket torn at rear and spine and chipped at bottom of spine. Remains of old tape holding plastic covering. Booksellers's label and detachment at front and back pastedowns. See photos. Rackham colour and black and white illustrations throughout. See Henbane Books for my other Rackham offerings.",
+  "categories": [
+    "Children's Illustrated Classics",
+    "Childrens Books",
+    "Classics",
+    "Illustrated Books",
+    "Rackham",
+    "Shapespeare",
+    "Vintage Books"
+  ],
+  "other_details": [
+    {
+      "label": "Language",
+      "value": "English"
+    }
+  ],
+  "inventory_number": "132"
+}

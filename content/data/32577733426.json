@@ -1,0 +1,41 @@
+{
+  "title": "The Hobbit",
+  "author": "J R R Tolkien",
+  "price": 75,
+  "available": true,
+  "abebooks_url": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32577733426",
+  "photos": [
+    "/content/photos/32577733426/01.webp",
+    "/content/photos/32577733426/02.webp",
+    "/content/photos/32577733426/03.webp",
+    "/content/photos/32577733426/04.webp",
+    "/content/photos/32577733426/05.webp",
+    "/content/photos/32577733426/06.webp",
+    "/content/photos/32577733426/07.webp"
+  ],
+  "condition": "As new",
+  "binding": "Hardcover",
+  "first_edition": false,
+  "signed": "",
+  "publisher": "Folio Society, London",
+  "year": "2002",
+  "edition": "Illustrated Edition",
+  "illustrator": "Eric Fraser",
+  "dust_jacket": "",
+  "description": "Seventh printing (2002) of the re-printed 1977 Folio Society edition in maroon slip case . Illustrated red boards , maps on pastedowns . In as new condition.",
+  "categories": [
+    "Children's Illustrated Classics",
+    "Childrens Books",
+    "Classics",
+    "Folio Society",
+    "Illustrated Books",
+    "Tolkien"
+  ],
+  "other_details": [
+    {
+      "label": "Language",
+      "value": "English"
+    }
+  ],
+  "inventory_number": "171"
+}

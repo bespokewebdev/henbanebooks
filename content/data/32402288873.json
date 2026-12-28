@@ -1,0 +1,47 @@
+{
+  "title": "The Peter Pan picture book",
+  "author": "J M Barrie",
+  "price": 45,
+  "available": true,
+  "abebooks_url": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32402288873",
+  "photos": [
+    "/content/photos/32402288873/01.webp",
+    "/content/photos/32402288873/02.webp",
+    "/content/photos/32402288873/03.webp",
+    "/content/photos/32402288873/04.webp",
+    "/content/photos/32402288873/05.webp",
+    "/content/photos/32402288873/06.webp",
+    "/content/photos/32402288873/07.webp",
+    "/content/photos/32402288873/08.webp",
+    "/content/photos/32402288873/09.webp",
+    "/content/photos/32402288873/10.webp",
+    "/content/photos/32402288873/11.webp",
+    "/content/photos/32402288873/12.webp",
+    "/content/photos/32402288873/13.webp",
+    "/content/photos/32402288873/14.webp",
+    "/content/photos/32402288873/15.webp",
+    "/content/photos/32402288873/16.webp"
+  ],
+  "condition": "Very good",
+  "binding": "Hardcover",
+  "first_edition": true,
+  "signed": "",
+  "publisher": "Geo Bell, London",
+  "year": "1907",
+  "edition": "1st Edition",
+  "illustrator": "Alice Woodward &Daniel O'Connor",
+  "dust_jacket": "",
+  "description": "Brown boards at present covered in Bookseller's plastic. Possibly missing FFEP ? Corners bumped and marks on back boards and some pages. Page 14 illustration loose and small tear at top. No foxing and generally in very good condition. See photos. See HENBANE BOOKS for my other Peter Pan offerings.",
+  "categories": [],
+  "other_details": [
+    {
+      "label": "Language",
+      "value": "English"
+    },
+    {
+      "label": "Printing",
+      "value": "2nd Printing"
+    }
+  ],
+  "inventory_number": "83"
+}

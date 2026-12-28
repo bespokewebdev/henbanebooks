@@ -1,0 +1,56 @@
+{
+  "title": "Peter Pan",
+  "author": "Barrie, J.M.",
+  "price": 30,
+  "available": true,
+  "abebooks_url": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32323336777",
+  "photos": [
+    "/content/photos/32323336777/01.webp",
+    "/content/photos/32323336777/02.webp",
+    "/content/photos/32323336777/03.webp",
+    "/content/photos/32323336777/04.webp",
+    "/content/photos/32323336777/05.webp",
+    "/content/photos/32323336777/06.webp",
+    "/content/photos/32323336777/07.webp",
+    "/content/photos/32323336777/08.webp",
+    "/content/photos/32323336777/09.webp"
+  ],
+  "condition": "Fine",
+  "binding": "Hardcover",
+  "first_edition": true,
+  "signed": "",
+  "publisher": "Methuen",
+  "year": "1988",
+  "edition": "1st Edition",
+  "illustrator": "",
+  "dust_jacket": "Good",
+  "description": "First UK edition. Methuen London 1988. Hardback, purple boards, minor shelf wear otherwise in good condition with no marks or inscriptions. Jacket (not price clipped ) at present in Bookseller's plastic which has caused some rippling which might disappear if the plastic is removed. See photos. A perfectly good reading copy of this edition with the wonderful Michael Hague illustrations. See my listings under HENBANE BOOKS for other Peter Pan editions.",
+  "categories": [
+    "Childrens Books",
+    "first editions",
+    "Illustrated Books"
+  ],
+  "other_details": [
+    {
+      "label": "Language",
+      "value": "English"
+    },
+    {
+      "label": "ISBN 13",
+      "value": "9780416093926"
+    },
+    {
+      "label": "ISBN 10",
+      "value": "0416093922"
+    },
+    {
+      "label": "Series",
+      "value": "Book 6 of 13: Walt Disney"
+    },
+    {
+      "label": "Item weight",
+      "value": "810 grams"
+    }
+  ],
+  "inventory_number": "37"
+}

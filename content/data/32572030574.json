@@ -1,0 +1,37 @@
+{
+  "title": "Bradman- the Illustrated Biography",
+  "author": "Michael Page",
+  "price": 40,
+  "available": false,
+  "abebooks_url": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32572030574",
+  "photos": [
+    "/content/photos/32572030574/01.webp",
+    "/content/photos/32572030574/02.webp",
+    "/content/photos/32572030574/03.webp",
+    "/content/photos/32572030574/04.webp",
+    "/content/photos/32572030574/05.webp",
+    "/content/photos/32572030574/06.webp",
+    "/content/photos/32572030574/07.webp"
+  ],
+  "condition": "Good",
+  "binding": "Hardcover",
+  "first_edition": false,
+  "signed": "Signed by Author(s)",
+  "publisher": "Macmillan",
+  "year": "1998",
+  "edition": "",
+  "illustrator": "photos",
+  "dust_jacket": "Good",
+  "description": "Green boards with original (later) signature of Bradman on the dust jacket. Faded and rubbed spine. See photos.",
+  "categories": [
+    "Cricket",
+    "Signed Books"
+  ],
+  "other_details": [
+    {
+      "label": "Language",
+      "value": "English"
+    }
+  ],
+  "inventory_number": "150"
+}

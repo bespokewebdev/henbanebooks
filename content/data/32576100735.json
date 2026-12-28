@@ -1,0 +1,39 @@
+{
+  "title": "Boy",
+  "author": "Roald Dahl",
+  "price": 140,
+  "available": true,
+  "abebooks_url": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32576100735",
+  "photos": [
+    "/content/photos/32576100735/01.webp",
+    "/content/photos/32576100735/02.webp",
+    "/content/photos/32576100735/03.webp",
+    "/content/photos/32576100735/04.webp",
+    "/content/photos/32576100735/05.webp",
+    "/content/photos/32576100735/06.webp",
+    "/content/photos/32576100735/07.webp",
+    "/content/photos/32576100735/08.webp"
+  ],
+  "condition": "Very good",
+  "binding": "Hardcover",
+  "first_edition": true,
+  "signed": "",
+  "publisher": "Jonathan Cape, London",
+  "year": "1984",
+  "edition": "1st Edition",
+  "illustrator": "Quinton Blake",
+  "dust_jacket": "Very Good",
+  "description": "Blue boards with gilt lettering on spine. End papers feature Dahl family photographs. Very good dust jacket, not price clipped, featuring a drawing by Quintin Blake. Numerous photos and drawings throughout. No marks or inscriptions. Overall a very good copy that looks unread. See photos and see henbane books for my other offerings by Roald Dahl.",
+  "categories": [
+    "Biography",
+    "first editions",
+    "Roald Dahl"
+  ],
+  "other_details": [
+    {
+      "label": "Language",
+      "value": "English"
+    }
+  ],
+  "inventory_number": "156"
+}

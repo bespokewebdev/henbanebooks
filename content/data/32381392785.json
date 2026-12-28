@@ -1,0 +1,58 @@
+{
+  "title": "The Tales of Beedle the Bard",
+  "author": "Rowling J K",
+  "price": 30,
+  "available": true,
+  "abebooks_url": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32381392785",
+  "photos": [
+    "/content/photos/32381392785/01.webp",
+    "/content/photos/32381392785/02.webp",
+    "/content/photos/32381392785/03.webp",
+    "/content/photos/32381392785/04.webp",
+    "/content/photos/32381392785/05.webp",
+    "/content/photos/32381392785/06.webp",
+    "/content/photos/32381392785/07.webp"
+  ],
+  "condition": "As new",
+  "binding": "Hardcover",
+  "first_edition": true,
+  "signed": "",
+  "publisher": "BLOOMSBURY",
+  "year": "2008",
+  "edition": "1st Edition",
+  "illustrator": "J K ROWLING ?",
+  "dust_jacket": "",
+  "description": "2008 first edition published by the children's high-level group (a Rowling associated foundation) in association with Bloomsbury. Illustrated blue boards. No dust jacket as issued. Mint condition. See my other HENBANE BOOKS offerings for the edition lavishly illustrated by Chris Riddell.",
+  "categories": [
+    "Childrens Books",
+    "Illustrated Books",
+    "J K Rowling"
+  ],
+  "other_details": [
+    {
+      "label": "Language",
+      "value": "English"
+    },
+    {
+      "label": "ISBN 13",
+      "value": "9780747599876"
+    },
+    {
+      "label": "ISBN 10",
+      "value": "0747599874"
+    },
+    {
+      "label": "Series",
+      "value": "Book 2 of 3: Harry Potter: Hogwarts Library"
+    },
+    {
+      "label": "Dimensions",
+      "value": "1.3W × 11.9H × 18.5D centimeters1.3 centimeters width by 11.9 centimeters height by 18.5 centimeters depth"
+    },
+    {
+      "label": "Item weight",
+      "value": "1,050 grams"
+    }
+  ],
+  "inventory_number": "66"
+}

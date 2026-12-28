@@ -1,0 +1,41 @@
+{
+  "title": "A Christmas Carol",
+  "author": "Charles Dickens, Arthur Rackham",
+  "price": 125,
+  "available": true,
+  "abebooks_url": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32305101660",
+  "photos": [
+    "/content/photos/32305101660/01.webp",
+    "/content/photos/32305101660/02.webp",
+    "/content/photos/32305101660/03.webp",
+    "/content/photos/32305101660/04.webp",
+    "/content/photos/32305101660/05.webp",
+    "/content/photos/32305101660/06.webp",
+    "/content/photos/32305101660/07.webp",
+    "/content/photos/32305101660/08.webp",
+    "/content/photos/32305101660/09.webp",
+    "/content/photos/32305101660/10.webp",
+    "/content/photos/32305101660/11.webp"
+  ],
+  "condition": "Very good",
+  "binding": "Hardcover",
+  "first_edition": false,
+  "signed": "",
+  "publisher": "Heinemann, UK",
+  "year": "1933",
+  "edition": "",
+  "illustrator": "Arthur Rackham",
+  "dust_jacket": "No Jacket",
+  "description": "A good clean copy of this 1933 edition of the book first published in 1913. It has blue boards with black embossed cover and spine. The spine is faded but in good condition. There are no inscriptions or stamps. The book has a plastic covering.",
+  "categories": [
+    "Illustrated Books",
+    "Vintage Books"
+  ],
+  "other_details": [
+    {
+      "label": "Language",
+      "value": "English"
+    }
+  ],
+  "inventory_number": "3"
+}

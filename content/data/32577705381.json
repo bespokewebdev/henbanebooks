@@ -1,0 +1,48 @@
+{
+  "title": "Catch 22",
+  "author": "Joseph Heller",
+  "price": 395,
+  "available": true,
+  "abebooks_url": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32577705381",
+  "photos": [
+    "/content/photos/32577705381/01.webp",
+    "/content/photos/32577705381/02.webp",
+    "/content/photos/32577705381/03.webp",
+    "/content/photos/32577705381/04.webp",
+    "/content/photos/32577705381/05.webp",
+    "/content/photos/32577705381/06.webp",
+    "/content/photos/32577705381/07.webp",
+    "/content/photos/32577705381/08.webp",
+    "/content/photos/32577705381/09.webp",
+    "/content/photos/32577705381/10.webp",
+    "/content/photos/32577705381/11.webp",
+    "/content/photos/32577705381/12.webp"
+  ],
+  "condition": "Very good",
+  "binding": "Hardcover",
+  "first_edition": true,
+  "signed": "",
+  "publisher": "Jonathan Cape, London",
+  "year": "1963",
+  "edition": "1st Edition",
+  "illustrator": "",
+  "dust_jacket": "",
+  "description": "Sixth reprint (1963) of the first UK edition (1962). Red boards with gilt lettering on spine. No marks or inscriptions. Book in excellent condition. Full green dust jacket clipped at all four corners and at present covered in bookseller's plastic. Not bumped or rubbed. Together with a Yossarian postcard from Jonathan Cape and an original autograph of Joseph Heller fixed to the title page with removable tape .See photos.",
+  "categories": [
+    "Classics",
+    "first editions",
+    "Signed Books",
+    "Vintage Books"
+  ],
+  "other_details": [
+    {
+      "label": "Language",
+      "value": "English"
+    },
+    {
+      "label": "Printing",
+      "value": "5th or later Printing"
+    }
+  ],
+  "inventory_number": "166"
+}

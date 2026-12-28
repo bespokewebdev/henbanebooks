@@ -1,0 +1,53 @@
+{
+  "title": "Alice's Adventures in Wonderland",
+  "author": "Lewis Carroll",
+  "price": 800,
+  "available": true,
+  "abebooks_url": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32462073402",
+  "photos": [
+    "/content/photos/32462073402/01.webp",
+    "/content/photos/32462073402/02.webp",
+    "/content/photos/32462073402/03.webp",
+    "/content/photos/32462073402/04.webp",
+    "/content/photos/32462073402/05.webp",
+    "/content/photos/32462073402/06.webp",
+    "/content/photos/32462073402/07.webp",
+    "/content/photos/32462073402/08.webp",
+    "/content/photos/32462073402/09.webp",
+    "/content/photos/32462073402/10.webp",
+    "/content/photos/32462073402/11.webp",
+    "/content/photos/32462073402/12.webp"
+  ],
+  "condition": "As new",
+  "binding": "Hardcover",
+  "first_edition": true,
+  "signed": "Signed by Illustrator(s)",
+  "publisher": "Carroll Foundation. Melbourne",
+  "year": "1990",
+  "edition": "1st Edition",
+  "illustrator": "Gavin O'Keefe",
+  "dust_jacket": "As New",
+  "description": "The \"GO Alice\"illustrated by Gavin O'Keefe and published by the Carroll Foundation Melbourne 1990. After Blackman the best Australian illustrated Alice and this edition in excellent condition is signed by the illustrator. White boards slightly soiled at top and bottom with red and black dust jacket. No markings except the O'Keefe inscription which is not personalised. A rare offering at present covered in bookseller's plastic. See photos. See Henbane Books for my other offerings, particularly other Alice in Wonderland editions.",
+  "categories": [
+    "Alice in Wonderland",
+    "Australiana",
+    "Childrens Books",
+    "first editions",
+    "Illustrated Books"
+  ],
+  "other_details": [
+    {
+      "label": "Language",
+      "value": "English"
+    },
+    {
+      "label": "ISBN 13",
+      "value": "9781875244041"
+    },
+    {
+      "label": "ISBN 10",
+      "value": "1875244042"
+    }
+  ],
+  "inventory_number": "109"
+}

@@ -1,0 +1,41 @@
+{
+  "title": "celebrating 100 years of the Mitchell library",
+  "author": "Susan O'Flahertie (ed)",
+  "price": 35,
+  "available": true,
+  "abebooks_url": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32364782122",
+  "photos": [
+    "/content/photos/32364782122/01.webp",
+    "/content/photos/32364782122/02.webp",
+    "/content/photos/32364782122/03.webp",
+    "/content/photos/32364782122/04.webp",
+    "/content/photos/32364782122/05.webp",
+    "/content/photos/32364782122/06.webp",
+    "/content/photos/32364782122/07.webp",
+    "/content/photos/32364782122/08.webp",
+    "/content/photos/32364782122/09.webp",
+    "/content/photos/32364782122/10.webp",
+    "/content/photos/32364782122/11.webp"
+  ],
+  "condition": "Fine",
+  "binding": "Hardcover",
+  "first_edition": false,
+  "signed": "",
+  "publisher": "Focus, NSW",
+  "year": "2000",
+  "edition": "",
+  "illustrator": "",
+  "dust_jacket": "Fine",
+  "description": "176 pages, hardcover with DJ-both in as new condition. No marks or inscriptions.",
+  "categories": [
+    "Australian history",
+    "Australiana"
+  ],
+  "other_details": [
+    {
+      "label": "Language",
+      "value": "English"
+    }
+  ],
+  "inventory_number": "59"
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Under Milk Wood",
+  "author": "Dylan Thomas",
+  "price": 75,
+  "available": true,
+  "abebooks_url": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32323223679",
+  "photos": [
+    "/content/photos/32323223679/01.webp",
+    "/content/photos/32323223679/02.webp",
+    "/content/photos/32323223679/03.webp",
+    "/content/photos/32323223679/04.webp",
+    "/content/photos/32323223679/05.webp",
+    "/content/photos/32323223679/06.webp",
+    "/content/photos/32323223679/07.webp",
+    "/content/photos/32323223679/08.webp",
+    "/content/photos/32323223679/09.webp",
+    "/content/photos/32323223679/10.webp"
+  ],
+  "condition": "Fine",
+  "binding": "Hardcover",
+  "first_edition": true,
+  "signed": "",
+  "publisher": "Dent, London",
+  "year": "1954",
+  "edition": "1st Edition",
+  "illustrator": "",
+  "dust_jacket": "As New",
+  "description": "Brown boards. Extremely good green dust jacket , not clipped, very minor chips at top and bottom. 101pages. No marks or inscriptions. Usual brown tanning on front and rear end papers . Book at present covered with bookseller's plastic. See photos. Under Milk Wood was first broadcast by the BBC on 25 January 1954 so this edition follows very soon afterwards.",
+  "categories": [
+    "Plays",
+    "Vintage Books"
+  ],
+  "other_details": [
+    {
+      "label": "Language",
+      "value": "English"
+    },
+    {
+      "label": "Printing",
+      "value": "3rd Printing"
+    }
+  ],
+  "inventory_number": "31"
+}

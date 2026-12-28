@@ -1,0 +1,41 @@
+{
+  "title": "The Chronicles of Narnia",
+  "author": "C S Lewis",
+  "price": 95,
+  "available": true,
+  "abebooks_url": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32364779118",
+  "photos": [
+    "/content/photos/32364779118/01.webp",
+    "/content/photos/32364779118/02.webp",
+    "/content/photos/32364779118/03.webp",
+    "/content/photos/32364779118/04.webp",
+    "/content/photos/32364779118/05.webp",
+    "/content/photos/32364779118/06.webp",
+    "/content/photos/32364779118/07.webp",
+    "/content/photos/32364779118/08.webp",
+    "/content/photos/32364779118/09.webp",
+    "/content/photos/32364779118/10.webp",
+    "/content/photos/32364779118/11.webp"
+  ],
+  "condition": "Fine",
+  "binding": "Hardcover",
+  "first_edition": false,
+  "signed": "",
+  "publisher": "William Collins, London",
+  "year": "",
+  "edition": "",
+  "illustrator": "Pauline Baynes",
+  "dust_jacket": "Fine",
+  "description": "Seven Volume hardback uniform edition circa 1990 with matching dust jackets and all illustrated by Pauline Baynes. All in very good condition at present covered in bookseller's plastic.",
+  "categories": [
+    "Childrens Books",
+    "Illustrated Books"
+  ],
+  "other_details": [
+    {
+      "label": "Language",
+      "value": "English"
+    }
+  ],
+  "inventory_number": "58"
+}

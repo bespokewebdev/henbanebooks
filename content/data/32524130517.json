@@ -1,0 +1,56 @@
+{
+  "title": "The English Patient",
+  "author": "Ondaatje, Michael",
+  "price": 25,
+  "available": true,
+  "abebooks_url": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32524130517",
+  "photos": [
+    "/content/photos/32524130517/01.webp",
+    "/content/photos/32524130517/02.webp",
+    "/content/photos/32524130517/03.webp",
+    "/content/photos/32524130517/04.webp",
+    "/content/photos/32524130517/05.webp",
+    "/content/photos/32524130517/06.webp"
+  ],
+  "condition": "Very good",
+  "binding": "Hardcover",
+  "first_edition": true,
+  "signed": "",
+  "publisher": "Bloomsbury Publishing",
+  "year": "1992",
+  "edition": "1st Edition",
+  "illustrator": "",
+  "dust_jacket": "",
+  "description": "Dust jacket has some spots and chipped at top and bottom of spine and closed tears and previous owner,s inscription. Obviously read but quite acceptable condition by Booker Prize winning author. See photos.",
+  "categories": [
+    "Classics",
+    "first editions"
+  ],
+  "other_details": [
+    {
+      "label": "Language",
+      "value": "English"
+    },
+    {
+      "label": "ISBN 13",
+      "value": "9780747512547"
+    },
+    {
+      "label": "ISBN 10",
+      "value": "074751254X"
+    },
+    {
+      "label": "Printing",
+      "value": "4th Printing"
+    },
+    {
+      "label": "Dimensions",
+      "value": "20.3W × 25.4H × 4.7D centimeters20.3 centimeters width by 25.4 centimeters height by 4.7 centimeters depth"
+    },
+    {
+      "label": "Item weight",
+      "value": "683 grams"
+    }
+  ],
+  "inventory_number": "138"
+}
